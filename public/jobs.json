@@ -1,31 +1,9 @@
 {
-  "last_updated": "2026-11-29T21:08:54.816817",
-  "total_jobs": 23,
+  "last_updated": "2026-12-01T03:32:56.952182",
+  "total_jobs": 16,
   "jobs": [
     {
-      "job_id": "N253UXYxdmpjMmwwZ08zZUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZa013WnpORldEZDBVV05LUlVsM1ZrSXhabVoxZURoWFpXSlhORFIxVW5RMFowaHpXbEpsWDNFMFJtVlRaa2RHZUVKWWJuQnlUVEZtZWxGeVZYTnlhak5QVEd0dFQzSkhhMVUxU0doUE1VWkhTakJhVW5WeU0zQjBWMjl4VkV4S1VtSmxXa2hXT0Y5SlIxSm1MVkE1V0dod1QyaDNVRlJrWkVsNmFrdFFZM3BhWjB4aFlrOFNGMWhLVVUxaE5rZHlSRkF0TkhGMGMxQm9aVVJZZFVGSkdpSkJTRTR3UlRkRmRqTlhMWE4wUW5nd2FFaDJWMDlsYTNKUFlVUmpYMkZ0UlRoQjo3MjI2YTRlMQ",
-      "job_title": "Senior Analyst - People/Workforce Analytics",
-      "employer_name": "Stanford University",
-      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT85OpxupI9nXdqdopQMC1JnwOA1QjXa_qlrAGn&s=0",
-      "job_city": "Stanford",
-      "job_state": "California",
-      "job_country": "US",
-      "job_apply_link": "https://www.jobzmall.com/stanford-university/job/senior-analyst-people-workforce-analytics",
-      "job_posted_at_datetime_utc": "2026-11-29T21:08:45.277939Z"
-    },
-    {
-      "job_id": "VFJsMTRjQTVWM3l0QU1hOUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZWEEzVlRSU1VFdEdaRFJpVUZJM1RtUmlVRFkxVEdGRlVXOW1XWGRYZG5GRWExWnBibFoyWjBsVVRVSjROMjFLY25OV1RYQlhSWEp4U21wUlJERmZMVWxSYXpGbVRGRjJORms1TTFvd05FaFRTMWRWY21wWmRUTkhTak40Y1ZoV09FRnRTVTQzVEZCWWMzbG9WMnhRYVRCYVJrbEROMWR5YkV4a1JXbHFiekl4V0ZGNU9WUVNGMWhLVVUxaE5rZHlSRkF0TkhGMGMxQm9aVVJZZFVGSkdpSkJTRTR3UlRkR05UaGZaRGw2WVhoMVMwUTFRM28wUWtObFgxaHVaazVyYW5WbjozNjU5NTQ0Ng",
-      "job_title": "Remote HR Generalist - People & Compliance",
-      "employer_name": "Hokali",
-      "employer_logo": null,
-      "job_city": null,
-      "job_state": null,
-      "job_country": null,
-      "job_apply_link": "https://www.talent.com/view?id=646877635323767585",
-      "job_posted_at_datetime_utc": "2026-11-19T00:00:00.000Z"
-    },
-    {
-      "job_id": "bHpBeEJPUEo1aGF3blpDWUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbEptVVZCTmF6TjFYMWhaY3pZMFVEZ3ROV3B3VEdSWmRWUnBYMFJaWVd0RWIxVnFWVVJmVm5welVtaGpkRVJFT1hwQmRVUnVZVUp0Y0RsaGVFTllOMUJMV1c0MldWOXhVUzFoYUdaRFdURkxXVWx3YUhwSWNsZHlXak4wVW5Nd2QzVkdUbUZTTjNWdFVXWjNXa0Y2VkU5dWNqWlJNRkpOVWpoNU5YTjFPVTFLWWpsa04wY1NGMWhLVVUxaE5rZHlSRkF0TkhGMGMxQm9aVVJZZFVGSkdpSkJTRTR3UlRkSGFuRnlPVkJRV2w5YVNYQlpialpOV1VSbGJXSlhZVFJzYTFoQjphOGQ3MDMyNw",
+      "job_id": "bHpBeEJPUEo1aGF3blpDWUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXa05DV0ZkQ1kweHRlRW8wWWpOVVoxRlphMlpxU0RSUU9EbENOSEpZYUVkVlFqRnFYMW93YVVKc1F6SnlWVGRIVlZoZlgzTmlVVm81Y3paS2VFVk9SVWh4Ym01RlZFVk1lbFp6WkRkYVVraHBSV3BZZGxOWlNsQllha0V4YlZNMWJWTTRXV1ZKYlVsME0wSjFYMGt0YzFadWVFcFhMV05hVW1aZlFrcDRhR3hJWm5WVExXa1NGekJxT0U5aE4wTklSV05VY0hsamExQnhZV2wxZVVGRkdpSkJTRTR3UlRkSWNHTmtNRFJ1Tmtkd1RqbG5lVGxZWTIweVQydG9aVEY1VVY5bjphOGQ3MDMyNw",
       "job_title": "HR Data",
       "employer_name": "AMVAC U.S.",
       "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_a4T8X-TV7RsUXNPkTfNEKY5sfZHEmWmSJ17F&s=0",
@@ -33,32 +11,21 @@
       "job_state": "California",
       "job_country": "US",
       "job_apply_link": "https://us.trabajo.org/job-5381-def433b5fab18f0c564d158ecece028f",
-      "job_posted_at_datetime_utc": "2026-11-09T00:00:00.000Z"
+      "job_posted_at_datetime_utc": "2026-11-10T00:00:00.000Z"
     },
     {
-      "job_id": "OHRybjlsbDFXYnVuYVgtWkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVUZaVW0xYVZtbERNamhxZERsVVpWUmxRakI0ZFhGTmVGa3hjR05MWlZCMllsTmtSR1ZyYVhSc05YcGlhbXhETVUwMGVWWlNRVjloY21GSlpUaEZUbFZ5UTNCaFZ5MUZjR3hUT0hjNFJGTlFOSFZoYW14T1ZIaFVUakJ6T1hCaU1XSnBYMWhGU1ZOVVVubDVlSEF3V2pSdk5VRmpZbHBpY0ZZMmJVZFJaRTlwT0ZCd2EyWVNGMWhLVVUxaE5rZHlSRkF0TkhGMGMxQm9aVVJZZFVGSkdpSkJTRTR3UlRkRlJHdGxVa3hOUWpkRlgwdzBUbk5HYVVGTFluSmphM0pNYnpoQjpmM2UwZmNhOQ",
-      "job_title": "Analyst, HR​/Recruitment, Business Intelligence",
-      "employer_name": "Block",
-      "employer_logo": null,
-      "job_city": "Santa Ana",
-      "job_state": "California",
-      "job_country": "US",
-      "job_apply_link": "https://www.learn4good.com/jobs/santa-ana/california/hr_and_recruitment/5599428352/e/",
-      "job_posted_at_datetime_utc": "2026-11-05T00:00:00.000Z"
-    },
-    {
-      "job_id": "Tm95QnFpWk1hOTF3c3lyRkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbGxSVFRKMVJUQk1hREpDZUU1WlYxZGpUalZpYWkxa2RHNUVlaTF0UVZjMk9WOTZZbTlvZEVwRk1FUnBURjkwVEhka1NYWk1jakEzWlhONWMyZHNlbmd3WVd0TGVHZHVUbVpLTVVOVU9YUm1OakphVlVaWlMwbFRXVjlPZW1GM05saEhRMnRITTJsVE5UUmlWWEpDWmsxRlVWaFZhRTh0ZDNvdGFITXhSV2RVTUhOVFExRVNGMWh3VVUxaE9EWlNUSFo1UW5aeU1GQnpMVzU0YzFGUkdpSkJTRTR3UlRkSVVuWmpPV0pyUlRVeVkwRXdUVTU2YTBneFdIRnNkRE5UVVZkMzpkZDc1YjAyYw",
+      "job_id": "OVhiRkhZOE93b1NNWkJndkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbTFDWVhGbVpGSTJWRkZtVm1Odk1WaHNjbUZaTFdWcFVESlpUVzFYVkVSUlpHcENZeTEyWVVWbGNGRXdVMFJDYkZoV2RIUmZNVTFmUmxvM1UxcDJVVzl0YlV0amJVNDRXRjk2YjFSaFdIbDNXblJZUzFwV0xVYzBiamRuYms5a2VtZG5hVmd0YjNCNE5HOVZSV0ozZGpJNWRGcDBTV1Z5U214RVRWbFZOakJmV1hOcWEyWVNGek42T0U5aE5IVXpRalJVVkhkUVFWQjZjVFo2ZDFGSkdpSkJTRTR3UlRkRmJGWkxOekpzUnpoeFlrOWpjR3RMZG1ocVZrNWlha2x2UXpSUjpkZDc1YjAyYw",
       "job_title": "Workday HRIS Analyst",
       "employer_name": "American AgCredit",
       "employer_logo": null,
-      "job_city": "Irvine",
+      "job_city": "Anaheim",
       "job_state": "California",
       "job_country": "US",
-      "job_apply_link": "https://www.learn4good.com/jobs/irvine/california/info_technology/5671495523/e/",
-      "job_posted_at_datetime_utc": "2026-11-27T00:00:00.000Z"
+      "job_apply_link": "https://www.learn4good.com/jobs/anaheim/california/info_technology/5671495529/e/",
+      "job_posted_at_datetime_utc": "2026-11-28T00:00:00.000Z"
     },
     {
-      "job_id": "eUd3UEhDOUVzZzBpYmtiS0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbkZ5ZFZoNk1FWm9lRVp0T1dsWGJETkROVWh3TWkxRFZGaHBRV3h3TFROUWQwTXhUVU0yT1RKWE4zRk1kbVoxYURkM1JWa3RiMEo2TTJkUVJWZHRialpWVjFneVVqaEdiMlZyYzBScVl6SmpXRU5RVVhkVmRITkJhWFJHVFdsd2VtTnVMVTkyZWpGWVlraEpVVXRsTVdSUFdITlRaMDgzYVhCbmJFNHRiRkJWWTNoRVRVb1NGMWh3VVUxaE9EWlNUSFo1UW5aeU1GQnpMVzU0YzFGUkdpSkJTRTR3UlRkR1dGTXhWMlExUlRkc2FGZHFkVTR0VkRKeE9XOVdkbDk2UTBOQjo3OGJlMGEwNg",
+      "job_id": "eUd3UEhDOUVzZzBpYmtiS0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXblp5Vmw5U1ptWlJWRTlZUW1OcWJXWldiblZUUmpCak1YRnJVbGhsVWxKVWVuTlNiVVpGU0U1Qk1XTXpTMFZtUzBzMFNUaGxVVlZtUjJzM1drSk1NV1pUZVRGUVdrbEJkSGt0TUVsb2NFRndWamR4VDNac09FSlVWbU5qVjBnNWMxTmZlR3hTYlRJelIzcFpVa0V0WlZWb1FWOURkMVV3VUVKVGRWWnVTelZmTWpsdGVHWVNGek42T0U5aE5IVXpRalJVVkhkUVFWQjZjVFo2ZDFGSkdpSkJTRTR3UlRkSWRIQTVkMWhsWkRWYWNURm5jakYyT0hZMU1sZEhPRXRVVDNGQjo3OGJlMGEwNg",
       "job_title": "Workday HRIS Analyst – onsite based job",
       "employer_name": "Applied Materials",
       "employer_logo": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://wdbeacon.com&size=128",
@@ -66,10 +33,10 @@
       "job_state": "California",
       "job_country": "US",
       "job_apply_link": "https://wdbeacon.com/job/54691/workday-hris-analyst-onsite-based-job",
-      "job_posted_at_datetime_utc": "2026-11-29T21:08:49.654135Z"
+      "job_posted_at_datetime_utc": "2026-12-01T03:32:48.177825Z"
     },
     {
-      "job_id": "RzJtUjQ0MDlRcmNQQ1REYUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXWFF4UVVKMVJIRk5PVk5WT0hFM1UyY3hVVmRtVVZndGNGcHZkMTg1VWxGalVIaHlabWhCUzJzdE5uQTBlVFJFTVdOR2J6WlBaelZpT1dOSGRsaFRNaTFQY0ZabGFXNU9WV0l5UVdVd2VEUlBjMXBaWVVSRVoxVnJTVU16Tm1Felp6UTJNVzlSUzJReVYyWjJXRWRmUlcxWmFtNVJiekJMYVY5RWNuVnBNa1JLYlRsdVJXZ1NGMWh3VVUxaE9EWlNUSFo1UW5aeU1GQnpMVzU0YzFGUkdpSkJTRTR3UlRkSWJtbGFUMnMyVmtWSlR6bERWbkpIVEc1Q05XbGlTRVYyVUhKbjo3Y2Q1ZDJmMw",
+      "job_id": "RzJtUjQ0MDlRcmNQQ1REYUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVmRHY21kc1Z6TkdWbkZZWlc1elNHSllZemRCVWxkclNHeEVRMDlVUlY5eGJETnVPSFJ0V1ZCaWRrdE9hV3BIWjNOc1gwRkNRek41TjIxTFFqbGFWRFpyUTNsamRYa3RRMU5EWWtsdFdFbHNkVU14WkVaVk1FdEhVa1JJWTJ0VVFqVnhUVVU1ZDBsMFpFRkRiRnB3YWpsbVdrd3hWbUZMZDBOTVkwTTFORk5OZEdoaE1DMFNGek42T0U5aE5IVXpRalJVVkhkUVFWQjZjVFo2ZDFGSkdpSkJTRTR3UlRkSE5uSkNRM2RCY1V4SWRqUmlaRU5DT0hkNlJrTlFlSFZ4VFVObjo3Y2Q1ZDJmMw",
       "job_title": "HR Systems Analyst",
       "employer_name": "CHOC Children's Hospital",
       "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKCtP8fI6lJ7srDAfgqVV7F6OXEP3JqJe2TZEt&s=0",
@@ -77,10 +44,10 @@
       "job_state": "California",
       "job_country": "US",
       "job_apply_link": "https://www.jobzmall.com/choc-children-s-hospital/job/hr-systems-analyst-1",
-      "job_posted_at_datetime_utc": "2026-11-29T21:08:49.654147Z"
+      "job_posted_at_datetime_utc": "2026-12-01T03:32:48.177837Z"
     },
     {
-      "job_id": "OUNfNVFkbDkyU0Y4MkVYYkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVjlJYlVoeVRsOW5YMFZXUWtadVpuWldaMWRsYWtWNlRIUXhkeTB3Y1hOblpEWm5ka1ExVDJneWJrMTRhM2RVTTB0VVkzTTBTbXhtY2tneVRqVnVWRjlETlMxU09GUjNVREkyWkMxNGFVUlhRak5CVEhWSVNIbzRTVFI2WDA1UVpXVlFRbWRmTTNSRGIyZGFZMnRaVkRoa1pIVmtOekF0WHpOcFl6UjJTVWx1U2xsTFlsWVNGMWh3VVUxaE9EWlNUSFo1UW5aeU1GQnpMVzU0YzFGUkdpSkJTRTR3UlRkSFZ6ZDFNemhGTkZCbWNXeGhOa0ptUjJJNGRVNVFNRzFMYVZSbjpjNDNmMGZhNA",
+      "job_id": "OUNfNVFkbDkyU0Y4MkVYYkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXV1Z3V0ZkbVNVUjZWMGR1VWxWNGVXRXhPVXh4YURVNFpVdDNiVjluTjJWNFpGVm5OSFIwZHpWV1VXMVdVbTl2YzFGTFZVZ3hSemhwTkVGMVRrc3dTR1ppWHkxZlJHdERjRjl6V2psYVEyeHNNMlJhTVc4NE5WQmpXRlZ3VHpOWmMyNWliREZuT1hGemEydFlaMDVUUVd3NGJHOURiMkZWVEY4M1lYSTJkVWRJUWpjNWFtOFNGek42T0U5aE5IVXpRalJVVkhkUVFWQjZjVFo2ZDFGSkdpSkJTRTR3UlRkSE9GWnBhVkZvU1V4SlRqRk5lSE5HYTA5alQwOVNaM2hpY3pKUjpjNDNmMGZhNA",
       "job_title": "HRIS Analyst",
       "employer_name": "Mercury Insurance",
       "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_gZvOa8cPWYw1h5cYlJkS7NbcpeMbEWJ7-Ank&s=0",
@@ -88,21 +55,10 @@
       "job_state": "California",
       "job_country": "US",
       "job_apply_link": "https://www.jobzmall.com/mercury-insurance/job/hris-analyst-33",
-      "job_posted_at_datetime_utc": "2026-11-29T21:08:49.654151Z"
+      "job_posted_at_datetime_utc": "2026-12-01T03:32:48.177842Z"
     },
     {
-      "job_id": "SU1FeU1qR0x5MmdnckltSkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZa3htWms1a2RVUmtUV0ZOVmxJeWEzUjRhbVpuUVZOZlNXOHlXR054VXpsQk9IRnljMkZaVW5wQmRFSlRXRFZLTWxwUU9GOUZMWGN6Y2w5ZmMyUTJZa0ZNWWtKdmJFVkNZVXBLVlVGdWNHTlNRbUZ2Ukdkc1dGRnFVRGRUWjFoRVpFdG9UV1E1T0dreGFUTnNSbTU0TW5ablZGRnJWSEp2VW5OU1NHNTFWRlk1VFZGSGJta1NGMWh3VVUxaE9EWlNUSFo1UW5aeU1GQnpMVzU0YzFGUkdpSkJTRTR3UlRkRlN6ZFZURU5SU0RoeE9ISXdTazFJVUVWYWRXNTZZVXhoT0VOUjozYWU4Y2UyOA",
-      "job_title": "Workday Analyst",
-      "employer_name": "ImmunityBio",
-      "employer_logo": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://hiringcafe.com&size=128",
-      "job_city": "El Segundo",
-      "job_state": "California",
-      "job_country": "US",
-      "job_apply_link": "https://hiringcafe.com/job/workday-analyst-immunitybio-el-segundo-california-8txgdnoiznqfjusm",
-      "job_posted_at_datetime_utc": "2026-11-29T21:08:49.654154Z"
-    },
-    {
-      "job_id": "LUJqb25oZ2tkS21UY0c5aUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXV0Y1T1V0SGRqTnhUVkIwWkZwZk16QlhZazUwVW5BemVVcFdVV2R0UXpaRGQwNDVZMGRwY1hNeE4xSlZlRk5oVFVkRVNsOTBWakE0TUhobFEyWkRaa1pVWVhRMmVTMUNZVkowZEVNMlRETnhWRUk0Wm5wV00xWk1lSGhPTm10c1NWTktlbGhuU2xkNldVdGxhV0pQVm5GclJISnJURFF3YkdkUFIxOTRVRGRXTlZReExWWVNGMWh3VVUxaE9EWlNUSFo1UW5aeU1GQnpMVzU0YzFGUkdpSkJTRTR3UlRkR1JYSlBWV0Y2Y25wNFNtbHVXalJuYWpGNFpsSm5kWFphUVVSQjpjNDNmMGZhNA",
+      "job_id": "LUJqb25oZ2tkS21UY0c5aUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVU0zWkVGRE4ycFphVFpuZEd4RVpXMXdWbW96YzFGNFMzbGhRazVaTFcxbU9VMXdOelZVWlhaaVUxVldMV2hSYm5SSVlYUm1UWEZ0T0haWlVFMDNXVjkyT1c1TVRFdHZiMHRLZVdscldVMDJZa0l0ZEV0cFlrUjNaR3hyVURSZlEwVjVhSGxHWTJ0RldEbENObU0yY2pRelpsRlNiMVoxUVMxclJYTmpSVkpaTWtWek1XTVNGek42T0U5aE5IVXpRalJVVkhkUVFWQjZjVFo2ZDFGSkdpSkJTRTR3UlRkRk5HbHFRMlZFWkRaUU5uYzBaRWRTVGxacVUxTkpiWFYzTTBKUjpjNDNmMGZhNA",
       "job_title": "HRIS Analyst",
       "employer_name": "SpaceX",
       "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJgAPHgt97aNauRXyT9iExXyBE2FaI0k_02Yli&s=0",
@@ -110,43 +66,21 @@
       "job_state": "California",
       "job_country": "US",
       "job_apply_link": "https://www.jobzmall.com/spacex/job/hris-analyst-31",
-      "job_posted_at_datetime_utc": "2026-11-29T21:08:49.654158Z"
+      "job_posted_at_datetime_utc": "2026-12-01T03:32:48.177845Z"
     },
     {
-      "job_id": "WHpQNVFpYjdyOFloQVhjVUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVWhLTWt4cVRXYzFla2RqWldOZllXVTNRMUoyWjI5ZmFHRldjbkl4TVRCM1NsZFlNRzEzYlU4MFNFTjFWSEJ0YjFZMWFXaHFkREpPVEdOWlYwaFRWRXRTTnpaaE5EWmlVa3gyWkRsWFluZHdWa2hRWjNOTVdrdHNTWFF4UlVOTU5HUmhZWGRmY2tscWVGazJYMnAwWWtnM1FqVmpZMGw0ZWtWdGJIUlRVRGMzTTFkdlVHZ1NGMWh3VVUxaE9EWlNUSFo1UW5aeU1GQnpMVzU0YzFGUkdpSkJTRTR3UlRkSFJXeGpSR281U1ZKcE5HeDZPWE5NYm14S1EwZE9YemxDZDJWUjowZjU3YWNjMQ",
+      "job_id": "SF9Eb0RWN2h3SWpCNURCNEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZako1Y210YVdGUXdRVzFPYm5OcE56STBiMnN0VUc5VFkzSkNkREZLVG1JME9VZGFOM2xCTjNKc1ZIQkNWRjlQVEdwVFVFZDFaVlUwZEY5QmFVUlZVVUkzZVRGMGNURldhM1pVTWs5c2VWVXdZV1EzWW0xS2MzUklhMHRyYlVSbVZtRjNWVzAzVkdwb1ZrZ3pabEJKU0doUmVrVnRUVFJOVGxoRlVIUmxVWFZDWTJ0TFlWQVNGek42T0U5aE5IVXpRalJVVkhkUVFWQjZjVFo2ZDFGSkdpSkJTRTR3UlRkSFdHbFBlWEpOYTJKcWIybzRUMDVPYUcxYWIwNTZYM280UjIxbjowZjU3YWNjMQ",
       "job_title": "Sr. Oracle HCM​/HRIS Analyst",
       "employer_name": "Prosum (United States)",
       "employer_logo": null,
-      "job_city": "Anaheim",
+      "job_city": "San Diego",
       "job_state": "California",
       "job_country": "US",
-      "job_apply_link": "https://www.learn4good.com/jobs/anaheim/california/info_technology/5668268198/e/",
-      "job_posted_at_datetime_utc": "2026-11-26T00:00:00.000Z"
+      "job_apply_link": "https://www.learn4good.com/jobs/san-diego/california/info_technology/5668268195/e/",
+      "job_posted_at_datetime_utc": "2026-11-27T00:00:00.000Z"
     },
     {
-      "job_id": "ODVvRVhlbzV1RUl1MmxUN0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbGhtVWxkT2VteERkREIzZFZkME4yNVljRkpNTnkwMmVEZHNhR1l0YlZOaFlsaEtMWGg0T1ZGWGQyMXhTbnBwUW5wbVkxb3pTVlZCTkdJdFNYbG9kbkJVTldwb2FraEtOblEwV2tKUlkxQmlXRWN5UWpScVRXTTNWRXBuVG05cVZIbEdaMHRvVmxWYU1rdERTMlE1UXpSVmRIRmtPR2d0WldWa2VUTmpjemcyY1dWZmRETVNGMWh3VVUxaE9EWlNUSFo1UW5aeU1GQnpMVzU0YzFGUkdpSkJTRTR3UlRkSGExVXRXak15UzFGQ1VVSkVZVmR3TW1OQloyTmtVbXA0U1cxUjoyZDM2NGJkNA",
-      "job_title": "Need Local Workday HRIS Analyst in San Francisco",
-      "employer_name": "US IT Solutions Inc",
-      "employer_logo": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://jobilize.com&size=128",
-      "job_city": "Mountain View",
-      "job_state": "California",
-      "job_country": "US",
-      "job_apply_link": "https://www.jobilize.com/job/us-ca-mountain-view-need-local-workday-hris-analyst-san-francisco",
-      "job_posted_at_datetime_utc": "2026-11-24T00:00:00.000Z"
-    },
-    {
-      "job_id": "WmJOdjFPb21Eb2xFMDJVN0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXa1ZzUW1oemNITkhNM2RKYzFOWGJUbG1RVWhtZDFKWVlubDZkRTlXTkc5d2VrNXNNSEEwZW5kcmVqWnFYMGh4VFdkV1pGQm1NR1l6U2xsVlZIaFVVbDkwYkcxTFMzTnJjRkJ0YTA1VWJqUjRiMU5FTlc5RFJYZDVlWGc0ZUZsMFNXaHRkRWw0Umt4M1JURnNVbUY2TmpKaE5YaElNa3Q2ZDE5YVIxUndUMWxpWjBKbVdsQVNGMWh3VVUxaE9EWlNUSFo1UW5aeU1GQnpMVzU0YzFGUkdpSkJTRTR3UlRkRlJtRnBlRmhzWmpCR1MwbFRRVUZKTjFkWWMwTXpZMm96YjI1QjoyOWMzYzJhMQ",
-      "job_title": "Remote Dayforce HRIS Analyst",
-      "employer_name": "Spreetail",
-      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2uMLrtjnlkLZUdy1K26dnmiwZuz4K_kmmwAr2&s=0",
-      "job_city": null,
-      "job_state": null,
-      "job_country": null,
-      "job_apply_link": "https://www.talent.com/view?id=647250944316812065",
-      "job_posted_at_datetime_utc": "2026-11-22T00:00:00.000Z"
-    },
-    {
-      "job_id": "V0VnVk1VYXdUSk9FNVlIREFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbmRaVUhSdVVIUTBhbXRNZGtFeFYxbDVjMVJUVVZscGRHUXpWVWh0VERWQlZFaGFSekExYzB0WlduUktTbkZZWTIxU1F6YzNkVFl5VkVaSFNVNTNjRlZZZDBoYVUyNVRRM0ozV1VGU1FqaFlXbWRwU2poMVJFMDJkbmR0ZDFsVlFqUkpjMWxzTXkxRFFVOXJjMW80TldGRVJqSkVMWGQwU0VWYVgyOXJYMEpTYzJ4SlFrUVNGMWh3VVUxaE9EWlNUSFo1UW5aeU1GQnpMVzU0YzFGUkdpSkJTRTR3UlRkRlRtVkhkakk1Y1c5NVQzaGpZMjVJTFMxNGFHcE1aSGgzZEVsUjpjNDNmMGZhNA",
+      "job_id": "V0VnVk1VYXdUSk9FNVlIREFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXWFZhTkVoVlNrdG1RMjlIYzFsU1RHOTRRWGhrYkhCRGFtcE9NekpaV1RsWWIyeG5OVnBmYWxOaGNHbEthMlZ4VTJrNVRHOVBPRWd5ZFZabFNqazVaMVl0Wm10RFpWSk1Ua3d4TkRWcGVtdGZlV1ZLUjJOdExWSTROVTloVmpsMVpWRnJURTlVTWpaNFoyUnZOV1JMUVVwRGVXSTVjR3BRY204eGJqaFJiVWgxWjFGTGVVVVNGek42T0U5aE5IVXpRalJVVkhkUVFWQjZjVFo2ZDFGSkdpSkJTRTR3UlRkR05uVXpObUZtUVY4eExWWTVhbHBtY2xSYWFubG9NbDk1Um01bjpjNDNmMGZhNA",
       "job_title": "HRIS Analyst",
       "employer_name": "Foster Farms",
       "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTpJ5M-aiXzKy-E___zzoz1yGDKnPK8W9YtGZp&s=0",
@@ -154,65 +88,43 @@
       "job_state": "California",
       "job_country": "US",
       "job_apply_link": "https://www.jobzmall.com/foster-farms/job/hris-analyst-18",
-      "job_posted_at_datetime_utc": "2026-11-29T21:08:49.654172Z"
+      "job_posted_at_datetime_utc": "2026-12-01T03:32:48.177853Z"
     },
     {
-      "job_id": "aFAzNHNSQ3FEem93ZXFZdEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbFZwVkU1aVdVbzJWRXhoVjAxM1VIVjJjVzVzYzNsRFgwazRhR3RzYUhWWk9EVkZaVXhsZFhwV1kwWmZSMGhrVDJGTk0yTkxlVEpZY2tsamFEQXlhbEZ0VmxKUFdpMDJSV0l6YkVJM1V6ZFhVREpEWlhKaGJTMDJUMDlKUWpKNVpHZzNZV1F6VUVKRmFteDFTRFpOUkZKTVpYUnRlR1ZWVGs1UWJGRXRabFo2WVhKSVRsWVNGMWsxVVUxaExXRkVSRzgyVjJoMlkxQnpPVVI1Y1ZGWkdpSkJTRTR3UlRkRlNtOXRUME15VVVaU1RFMXlWVXhOVkhCSk1tTnlTakJHVEdsQjpkYjIzZmM5Ng",
-      "job_title": "Compensation & Total Rewards Analyst (Hybrid)",
-      "employer_name": "AppFolio, Inc.",
-      "employer_logo": null,
-      "job_city": "San Diego",
+      "job_id": "cVByMW9rLXlKeFR4S0lRdUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbEpRZFZSUWIybEJPREV4YldSS2FHMVlaRGRzU2paT2N6RmlTVmRRVkhaRE9UWmlPRWg1VDFGUFVGSXhZbE41WjBWNmQyb3RjVWxNYlhCcllXUkNRV0kzUWt0U1YxZDZSRlV4UW5GdVRYcDFSREpQTURWdWNHWnlPVFJ5UTNaU016WnZWRkZrYW1SWlEzTTNaRlZIZGtscVIxbEtWMU51TjJkak4wWjFiSGw2T0ZaVWJWa1NGek42T0U5aE5IVXpRalJVVkhkUVFWQjZjVFo2ZDFGSkdpSkJTRTR3UlRkRmJqTlRVREpMTkd4WmFuTjBUeTF4WjBRd2JtczNhVlJ1ZUhSQjoyYWNhYWQ3OQ",
+      "job_title": "Sr HRIS Analyst",
+      "employer_name": "City National Bank",
+      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS74I4iIo3cQCGEih8INixTN7BLMlkn69gS_Lfp&s=0",
+      "job_city": "Los Angeles",
       "job_state": "California",
       "job_country": "US",
-      "job_apply_link": "https://us.trabajo.org/job-2283-cfc90b338040752bc57e19cf6b520d2e",
-      "job_posted_at_datetime_utc": "2026-11-18T00:00:00.000Z"
+      "job_apply_link": "https://www.jobzmall.com/city-national-bank/job/sr-hris-analyst",
+      "job_posted_at_datetime_utc": "2026-12-01T03:32:48.177857Z"
     },
     {
-      "job_id": "SmJSakEtTWE1Wm9ONjZsREFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbkZqYW5GV2NWUTNlalppVTJ4dE5WWlBNRVZSTlZGWE5GUlliREpDTm1FMVRXb3hiM1E1UkVOelRWQTJXalkyUkZVM1FWOXhUR1kwU0hSak5HMHpTVXBqTTFOa1NIaGlTVEpxVTJKd2NrOHRORGhUVkZFeFdVeHZTVTFhTmtSV1J6YzFhMlZUZDNGUFNrOXlNVlZaYm5rekxWZDZVMmxCWm1Kdk9UaFhYMEZ5TlU1V2NUSVNGMWsxVVUxaExXRkVSRzgyVjJoMlkxQnpPVVI1Y1ZGWkdpSkJTRTR3UlRkSVFqZDFOWFIwZGxCWVpGUmxWRlIyTlZoT2QzVnJSRXQ2Um5KbjpmMjcwN2Q3OA",
-      "job_title": "Remote Compensation Analyst",
-      "employer_name": "The Wonderful Company",
-      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUoFm5MGTRLulfou5V9qegmIOpU7VNC2OimhUZ&s=0",
-      "job_city": null,
-      "job_state": null,
-      "job_country": null,
-      "job_apply_link": "https://www.talent.com/view?id=635758391186884487",
-      "job_posted_at_datetime_utc": "2026-11-29T21:08:53.816002Z"
-    },
-    {
-      "job_id": "MjBIVGd4ZktRZmtlaXR6S0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZWGREVkVOck5sQkpiMmcxT1hGM1lYWnpRVFJRYmpodFRrWkZRV2xRU0doMVp6SmxiMDFhUWxOMWFrNXZlRUpvU3pCaWRUbGFVbkZyWkd4S1Vta3liWGxVVFV4VlNGaHZOa0ZKV0Voc1RWOWlSSFoyYjFoTGJXZDBSRlJoVmxoa2FsOURjVjk0Tkc1bVUxcDZlbVpIUjNZemNscDFNRTF5YTFOdllYbEhaa2RXT0VkVWVsTVNGMWsxVVUxaExXRkVSRzgyVjJoMlkxQnpPVVI1Y1ZGWkdpSkJTRTR3UlRkRk5XeERVMWRqZVdWa2VtNW9jbGhtTmtsYWVGUkdWV3h2YjJOUjpmMjcwN2Q3OA",
-      "job_title": "Remote Compensation Analyst",
-      "employer_name": "The Wonderful Company",
-      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUoFm5MGTRLulfou5V9qegmIOpU7VNC2OimhUZ&s=0",
-      "job_city": null,
-      "job_state": null,
-      "job_country": null,
-      "job_apply_link": "https://www.talent.com/view?id=635758330218744315",
-      "job_posted_at_datetime_utc": "2026-11-29T21:08:53.816014Z"
-    },
-    {
-      "job_id": "bktOUU54UmR5d1FhYnlDT0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXWEZSU1RCRmRIaGFVakphVFVnNWIzaFBRbXAwZVc0elNtMXZSVWw1Y2tnNVJtMXpialo1YzBKSE5uWTBiM0p5UmxaeVRucGxlV2hDZVdkcWEzRlpTWGhNV1ZScWRWUjRla04yVW1waFQwbDZkbEF5UmxkRWMwRnpNVTVuVUZCek1GVm1PRlU0VUhKWGNGOTZNRTVuWDBoRWVqZzFURWRVVVRORUxXZGZNVWsyYTNWRk9YSVNGMWsxVVUxaExXRkVSRzgyVjJoMlkxQnpPVVI1Y1ZGWkdpSkJTRTR3UlRkSU5UTXhlVGRwT1RVdGVqVkViRkV4VW5GU1ZtZFFNREZ3ZW14bjpmMjcwN2Q3OA",
-      "job_title": "Remote Compensation Analyst",
-      "employer_name": "The Wonderful Company",
-      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUoFm5MGTRLulfou5V9qegmIOpU7VNC2OimhUZ&s=0",
-      "job_city": null,
-      "job_state": null,
-      "job_country": null,
-      "job_apply_link": "https://www.talent.com/view?id=635758309626546683",
-      "job_posted_at_datetime_utc": "2026-11-29T21:08:53.816018Z"
-    },
-    {
-      "job_id": "S3AwdVlDYlhaRVI0dllPZUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZa3B2ZVZoS2NsWlZNWEJwWmpSc1dFbDFhSFIxWVhsTVNIaHhVMnBRWm1wbE0xVjJjbmhXVnpVeE9ERnFlVkYxTXpKc1dqVTJWak56ZFZSMU1HTnVORVJaWW5rd0xWUlBhelJVZFhaWVRqUm1Wa1JSVVZOMVlYZ3daV1JVVG01dlZtaGtlVGhOWlRjeGVUSlhOR2szV1c5R1RsOXNZVE16Y2xrNFlUQlhVeko0TW5WZlJVSVNGMWsxVVUxaExXRkVSRzgyVjJoMlkxQnpPVVI1Y1ZGWkdpSkJTRTR3UlRkSVpXZHdYMmRZV2paRllVa3RiM3BuZW5kVFlrTm5XRzQxVVU5bjozNjA0NTI3OQ",
-      "job_title": "Compensation Analyst",
-      "employer_name": "Lifelong Learning Adminstration Corporation",
-      "employer_logo": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://career.io&size=128",
-      "job_city": "Hi Vista",
+      "job_id": "TWVCVGFBMExHeGNfWS03MEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZa1JOTlVVMFYwSXdjR0Y1TmpCdFpGZFRiREExWm5BNGVVZFRaV1I2YUdSbVRUZEJWa0U1T1RkSVYxcHFOMVJaT1c5ZlNEUkNaalZyVDJ0bFExVnJTR2xUZDFGVlVEUTJZMk5oWTBSQ1FVTjRSbFF4WVZWWGRtUm9TMVpTVm5OVlltWlpRVFZ6YVU4eFNTMVFWMjFIUjJZMVNYQkdaMUJpU25kdFNWcFlSVWMyYTJWVWJUY1NGek42T0U5aE5IVXpRalJVVkhkUVFWQjZjVFo2ZDFGSkdpSkJTRTR3UlRkSE1tUk9XSFV6WjNOdVlVRlNWekJGTUhWcVJHWklTRkpXYldKbjozYWU4Y2UyOA",
+      "job_title": "Workday Analyst",
+      "employer_name": "Scripps College",
+      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWpSA96wDjGKKawLUEg3o3rRLtFkgtWyn9kpTB&s=0",
+      "job_city": "Claremont",
       "job_state": "California",
       "job_country": "US",
-      "job_apply_link": "https://career.io/job/compensation-analyst-hi-vista-lifelong-learning-adminstration-corporation-b0fc12152aae4447096727bb00dbbcf4",
-      "job_posted_at_datetime_utc": "2026-11-29T21:08:53.816023Z"
+      "job_apply_link": "https://www.jobzmall.com/scripps-college/job/workday-analyst-8",
+      "job_posted_at_datetime_utc": "2026-12-01T03:32:48.177861Z"
     },
     {
-      "job_id": "U00wYjBXN09tQk5UWGthQ0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVzloYVZwWVMwTXRaVUpCVkRCbWVETmFMVkIzV21Sck56Y3dhMTluVEVSek5rVXpiRkZhU25WemNucDJjVTF4YkRGTGJtdHJjVEp5ZGw4NExXeHRObGhDVTFOQ1QyWXRTalF5TFVGUmNIcDVVVTF2Y1UxcU9YQXlVbkl5Vkc1U1N6SmlTR2gzWTFZeVVWSlVNbXRuVjFCbVJGTkZiSEJ0TFhwSVVsbDVURmRoZVhOeGRFUVNGMWsxVVUxaExXRkVSRzgyVjJoMlkxQnpPVVI1Y1ZGWkdpSkJTRTR3UlRkRlRVaHRiRzAyVkZKb2FISkRSVTF0VWxBMmFVcE1XalZoWDBSQjpiYTIxMmRmOA",
+      "job_id": "VE05akx4eEV3MElHZE5vSEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXalI1U0ZCeWRVNXFXbXgzTnpacVJGbzBaMUJaVld4RFJqWXRRVFZXWkRkS05YYzBVRWxIWkY5UWQxaGtiVFEwU21wM1V6ZDBiVlJSZFRWVVdtNHRVa3BVUXpaRVZubHhURnBaVVY5cFoweGFlR1l0WlhWdldIQnFVbEJ2V2psNmNtZGtXa0pMZWtaM1FVcFFhSEpMV1ZRelpXMU9lRGRJUWpJd1JVUnRPR3hrZUVnemIwa1NGek42T0U5aE5IVXpRalJVVkhkUVFWQjZjVFo2ZDFGSkdpSkJTRTR3UlRkR2VrVjNNSFE0Y0hCVFdqTm9aM05LVjNGVWJIZG1OMW80WkVWbjpiMTM5ZjJiZA",
+      "job_title": "Senior HRIS Analyst, ServiceNow HRSD (flex-hybrid)",
+      "employer_name": "UCLA Health",
+      "employer_logo": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://jobzmall.com&size=128",
+      "job_city": "Los Angeles",
+      "job_state": "California",
+      "job_country": "US",
+      "job_apply_link": "https://www.jobzmall.com/ucla-health/job/senior-hris-analyst-servicenow-hrsd-flex-hybrid",
+      "job_posted_at_datetime_utc": "2026-12-01T03:32:48.177866Z"
+    },
+    {
+      "job_id": "U00wYjBXN09tQk5UWGthQ0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbnB3U3pjeGFYSkplVVpIT0VjeldGOUtRa3QyUTNad1MxQXhUbTVoZEZCUmJIWnZaMDFhWm5ZNGJVRXhYMnh5Wm1Sc1ExTjRaMGhFV0Y5NmVHRjBWWGxRYkRaaFZHcFdiekF6UjFGclowRjFNMUJxYnpsUFZHbFhVVFZoVGxRMFpHc3hRazgyTFRKMGNtcGFlSEo0U0hVdFREQXlZemhhY1doSVIzUTBPSFZaUWxoeGEza1NGelZxT0U5aE9GTnBUMlZxUW5kUVFWQTBZVzV0TkZGM0dpSkJTRTR3UlRkSFR6QmlNa010Wm0xMGFYSlZSbEJVWDBWeE1VNTBOWFp5Y2xObjpiYTIxMmRmOA",
       "job_title": "Early Career Compensation Analyst",
       "employer_name": "Affirm, Inc.",
       "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaebKslOTzWTYWSQoKZcDW9nooV9Gmxyd9PGa9&s=0",
@@ -220,10 +132,10 @@
       "job_state": "California",
       "job_country": "US",
       "job_apply_link": "https://www.learn4good.com/jobs/anaheim/california/hr_and_recruitment/5671339472/e/",
-      "job_posted_at_datetime_utc": "2026-11-27T00:00:00.000Z"
+      "job_posted_at_datetime_utc": "2026-11-28T00:00:00.000Z"
     },
     {
-      "job_id": "VTVDZlNvM2lnZHhLaTZabEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXWGgxTlZZeVYwcDVPRGd6WlhGZllubHNia3hSUlhKTlRWWnFUVVZKUWpkdllXOW1lak5CTWtOWVkwMVJjMDFvUXpGMFlqaElVSEp4WkU1Q2FHMVZRbTVQWDJ0MlpuWmtUR2h2YVVNdFlVaFRlazkyTXprNWVGVnlkVVZmU25GTk5FRXdSM2swV2kwMWRHTmtNMk5QWkd0eGJIaEZUR290Y1dsRlNEQm1iVXR0ZEROV2VESVNGMWsxVVUxaExXRkVSRzgyVjJoMlkxQnpPVVI1Y1ZGWkdpSkJTRTR3UlRkRmVVRnRRbEZHY0hoU1pIWkljRE5CTmtWQk9ISTJaRmRaUVdGMzpkMTRhZjk3MA",
+      "job_id": "VTVDZlNvM2lnZHhLaTZabEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXakp1YmxOTlRWbHROMkpaTlRKa1IzUktVV0pGZGtkeE1ESkVVazFWVGtGRVZqQk1UR05xWmpod1dtbzFjbUl0WWtKMWEzcFRiRFpqWkVKNlpXWTBMVXd4V25oNGR6WnRlV2hoU1Vab2JuRlZjSFZxWDNaM1QwVk1VemxJTkRWNU4xVTRSVXRHTFRGRVdrZENjMmM1T0c1UU0wRktjR052YVV4U01tdFlZa1ZSZEhaVWF6Y1NGelZxT0U5aE9GTnBUMlZxUW5kUVFWQTBZVzV0TkZGM0dpSkJTRTR3UlRkSFZVcHZNSE5sYVhKMlJtWjZWVkl4Tm5GeWVtTTNVVFJXTkRGQjpkMTRhZjk3MA",
       "job_title": "Global Total Rewards Analyst",
       "employer_name": "Warner Bros.",
       "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROgzVyZaKZ0o63FOV8QRYo2Qa5zMWfqwQ7CXJB&s=0",
@@ -231,29 +143,40 @@
       "job_state": "California",
       "job_country": "US",
       "job_apply_link": "https://www.jobzmall.com/warner-bros/job/global-total-rewards-analyst-1",
-      "job_posted_at_datetime_utc": "2026-11-29T21:08:53.816032Z"
+      "job_posted_at_datetime_utc": "2026-12-01T03:32:55.951104Z"
     },
     {
-      "job_id": "cTlleHFVNUx0djV5bFplUUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbXREUWxOTlptdE5MVzlFYTFGZlZVRXdaRTVEVmtSdE0zZEhabFExWmpkRlRFSk1YMHg1UW5CWlYxVlNhR1ZsTUhOSmVEWkZTVmQxZWxScGNUUjFVVXBwZEdFeWQxQnhlVnBpV0hkMlpWTnNXVVppWkVvME9HUkJXV1pmUVhCMlptNUdVWFJsZHpVdGNIazNXa05IVFRoRlNVUkhhR3BQUzJVdFVFMXdjbVJoVlhkdWNFNFNGMWsxVVUxaExXRkVSRzgyVjJoMlkxQnpPVVI1Y1ZGWkdpSkJTRTR3UlRkRlJIbEhOSEZWY3pWRUxWWlhWVGd3U3pST1FsTmlhV2xMZG14Mzo3ZjM2Y2VhZQ",
-      "job_title": "Remote Executive Compensation Analyst",
-      "employer_name": "SanDisk",
-      "employer_logo": null,
-      "job_city": null,
-      "job_state": null,
-      "job_country": null,
-      "job_apply_link": "https://www.talent.com/view?id=635758358524273524",
-      "job_posted_at_datetime_utc": "2026-11-29T21:08:53.816036Z"
+      "job_id": "RU8wNk5HU2ZYVjk1a19CekFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXWFowVVc0NGFXNTBZMkptWm5CVlpVRjBNWEZqY0RBMlNuSlhWMHgwU25SUVNWUllWREZKVWtwTVpUaHZNVEpMWTAwd1JVTmpVelpsVWxoSVR6TmFiRUU0TW5ORWJXSklYMEZ5VjJwTVQyaHZNbVIyYlhsTVZXRkZjRVZqY2toU0xVUm1RaTB4WTJOSFVHWm5aVTFtVjFrd05VSlNTV0p3WmsxbWRGcDRUSEZaYlRkU1oza1NGelZxT0U5aE9GTnBUMlZxUW5kUVFWQTBZVzV0TkZGM0dpSkJTRTR3UlRkSFprMHpjVTVSU0ZKMmR6SXpaVkJtU25sUk9XZHFhVms1WVZwbjoxODJjNDAwYQ",
+      "job_title": "Senior Executive & Equity Compensation Analyst",
+      "employer_name": "Electronic Arts",
+      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDT-mFcuKqf7SwMwmtbc0lXL6ywFm3KECDb0-X&s=0",
+      "job_city": "San Diego",
+      "job_state": "California",
+      "job_country": "US",
+      "job_apply_link": "https://www.learn4good.com/jobs/san-diego/california/hr_and_recruitment/5672320075/e/",
+      "job_posted_at_datetime_utc": "2026-11-29T00:00:00.000Z"
     },
     {
-      "job_id": "YVB6NlhSYl9xWnh3VUFWREFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVWxZVEZjd2VUaHhaVmR4Y25STmVHeFBlamhZZFhoWFRrZHViMlJqZVZGMFMyTjZkbFF6WVUxNFVXeFRTRlkyUVRnMmVrcGtMV2R1UlRBNGEwMDJZMnhXTURreGVubGliR0oxUkdKT1QwNXBWbEJWV1ZOb1VqVm9SRVJYZWpkWWVEUmxiWFpFVlROZmVHNW1ia1ptU25sRVkzcHVkR3c1VjNBM1VIQXhRekoxWjI5V09XSVNGMWsxVVUxaExXRkVSRzgyVjJoMlkxQnpPVVI1Y1ZGWkdpSkJTRTR3UlRkR2EzUkhabWhSTlVoUmNYaFRhR1I0T0RFMk9ERlhUWFY0TUY5Qjo1MmM0MTdhMA",
-      "job_title": "Compensation Analyst II - HR",
-      "employer_name": "Alliant Insurance Services",
+      "job_id": "ZHBmNk13ckU3MVdNdkRsaEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXa3gwVW5FNU5XUXhOek53ZURsYWRrVjBUazVWV2xoRFFuZElkV1JGTkV0NlVYUk9kbHBLYlRWVE5UbGpRbkozTldoVVRVdFdMVUptYTA5V1NERjFaMWhPUWt4cFVEZHFTRTh3YUdrMFIzbFBjV2RsUVhKUWRGQmlXRzFVVkdNME4yY3dlRGt4ZFdkT1gyVmlWVVpQUlVoTFowVnpabEJDV0dvd1luWTNZMjVVVkdoNVUwWVNGelZxT0U5aE9GTnBUMlZxUW5kUVFWQTBZVzV0TkZGM0dpSkJTRTR3UlRkSGVucEhabmRGWVdSQ05IUkNVMEZXTjFaQ1RVRTBUVVZaYUV4QjpjYTM3NmViZg",
+      "job_title": "Fractional Compensation Analyst: Project-Based Advisor Network",
+      "employer_name": "Arootah",
+      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnV45s_VctQc71RJ9RrFalULp1cWiYmHoJceaY&s=0",
+      "job_city": "San Jose",
+      "job_state": "California",
+      "job_country": "US",
+      "job_apply_link": "https://www.learn4good.com/jobs/san-jose/california/hr_and_recruitment/5599471379/e/",
+      "job_posted_at_datetime_utc": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "job_id": "LTdpSW5FcGRBcTNBcVFPTEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbTFsVnpaTlgyZGpabFZvVWxWVlJHMU1WbnBpVjI1U1kyNTVZazk1YjE4d1RrUjNiRjg0VlRSTFNFbzJWR0U1T1V4NmNtcHhjVk5IYlRoRGNURkpRMWd3VEV4S09HSjNOSEZ0VDA5TmRtdEVjVkU0VldRdGFIUk9ORlJUVVVoTmNIUkxMV0pQUnpCbVN6QXRNRGRQVVZGemJrMXpXbm8wTjJoUGRVSm9WRFJFUkdrMVprSVNGelZxT0U5aE9GTnBUMlZxUW5kUVFWQTBZVzV0TkZGM0dpSkJTRTR3UlRkSGVEaFNPR1pLVHpacGFWUk1UbFY2VEZZMVZtVktPV3RuVFROMzpkMTdjOTIwYQ",
+      "job_title": "Emerging Talent: Employee Experience Analyst; AI-Driven",
+      "employer_name": "WTW group",
       "employer_logo": null,
       "job_city": "Santa Ana",
       "job_state": "California",
       "job_country": "US",
-      "job_apply_link": "https://www.learn4good.com/jobs/santa-ana/california/hr_and_recruitment/5600790994/e/",
-      "job_posted_at_datetime_utc": "2026-11-05T00:00:00.000Z"
+      "job_apply_link": "https://www.learn4good.com/jobs/santa-ana/california/hr_and_recruitment/5666002162/e/",
+      "job_posted_at_datetime_utc": "2026-11-25T00:00:00.000Z"
     }
   ]
 }
