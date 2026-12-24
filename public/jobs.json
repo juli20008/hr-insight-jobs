@@ -1,75 +1,42 @@
 {
-  "last_updated": "2026-12-23T19:27:42.286919",
-  "total_jobs": 23,
+  "last_updated": "2026-12-24T19:24:14.223577",
+  "total_jobs": 16,
   "jobs": [
     {
-      "job_id": "UURqbnZEY1V1cHVmM1dYcUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVjlTYjI5RFkyTldhRmhTV1ZvMFJHeGFabTg0WWxobldHcEhjVkpHVEdScFEyZHNSV1owZFUxMFJtOXVObTlQV1RoYVJuaFJSalp6TlRJeFVHeG9WazlKY0hZdFQwcGZVa3hmV2xoRVVWOVNVMlZxWmtoalpIaE1ZVWxpVTBOeU1tRjBMWGxQUlRKWVRIZGZURXRxTVVwNGNrTnFhRkZaWkhGT2VYWXdObU0wZUhkbFQwb1NGMjVEUVhOaExWOWtTQzF4YjJoMlkxQnZTV2x1Y1VGUkdpSkJTRTR3UlRkR05sTk1SVEZxWVdzNE5XaG5TMU5RVGs0eldFMWlkVVI0TTA5bjplNjE4NWFhYw",
-      "job_title": "Workforce Planning Analyst",
-      "employer_name": "State of California",
-      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEosUAAJS9PzLqMEeQ9JSyf8AwfeJpbYgd92Jw&s=0",
-      "job_city": "Sacramento",
-      "job_state": "California",
-      "job_country": "US",
-      "job_apply_link": "https://www.learn4good.com/jobs/sacramento/california/business/5715675652/e/",
-      "job_posted_at_datetime_utc": "2026-12-07T00:00:00.000Z"
-    },
-    {
-      "job_id": "MVBtclpLWHZrWGNxSW05eEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVXM0V0ROUGRXWjRRbk5xVkhweWNqUnZVeTFaT0RCSVdFUk1kbFJtZVcxS1NUUnBjSE16Y1ZaMVR6ZzJOVnBQWVVsclgyVldibFJwTlZKWU0xSmlTRXB2VEhGTE1uazVTRlpaTUVzdE1VUjNUM1l3Ym5WRE1FUkdXRVI2VTBaSFkzZGxkMnRhY0dsSmRHVk1TakY2YlhOaVZHeHpTRFF4WjBaUWQxOVpjRFJqZFhsWVRtb1NGMjVEUVhOaExWOWtTQzF4YjJoMlkxQnZTV2x1Y1VGUkdpSkJTRTR3UlRkSExYUkNhRU5FV0dob2FscDVkMGhCUnpodFEzUldXbFF4YVVsMzoxNWFjMWY2MA",
-      "job_title": "Human Resource Analyst",
-      "employer_name": "City of Stockton",
-      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBXwIoUtt6ft5OWddpqCBeztHL9vxI_6iIkNNa&s=0",
-      "job_city": "Stockton",
-      "job_state": "California",
-      "job_country": "US",
-      "job_apply_link": "https://www.jobzmall.com/city-of-stockton/job/human-resource-analyst-10",
-      "job_posted_at_datetime_utc": "2024-04-03T20:39:00.000Z"
-    },
-    {
-      "job_id": "dThJZnpWbFgzRlAzcW5hTUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbkp1TXpkcGEwMWpURzFMUlZkbFpVWkhNVTlyYTBwdmFXcHNhR3B3VWt0TGFUTndORzFUV0RWNlJsOXNNMjlKUVZGT2FsZGhNazVMVW01WE0yRkRNMHBQV1RaT2MwUkZXRXB0VkVkck5XcElYMkYxVFhkNmIwbG9Nakl0TkZwbFYwSlhTako0TlRCM1RYSk1NR2hCTVZkSWFtZHVXWGhqWXpneWFsVkhSRlUzZEVsbFYyb1NGMjVEUVhOaExWOWtTQzF4YjJoMlkxQnZTV2x1Y1VGUkdpSkJTRTR3UlRkRlJtdFhYMDlvVldjd2VrOWFVSGxaYXpSVmNXMW9la3BwUmtOQjpiN2ViNTQ2MA",
-      "job_title": "Payroll/HR Analyst",
-      "employer_name": "RemX",
-      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSusrthlZfPzuIn2pTKo7udaHjIj7IN5p6qzkmJ&s=0",
+      "job_id": "LUJvdk9oTWlZN3VVLUw4VkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZazAyVFdwdVZFRklUMGd0ZDNOR1NHcDJiMGhZTFZGbmR6SnBaRGd0VUdKeE1uTXRVMUF4YjBrNVUyOUNNRzR4UVd4UFozVkxhSEZuUVZjemVYQXdSRjlQYW5KS2JVeFVhRzVTZERoMk5GRnhTMDFmYkU5RVVUZEhhVkk0WVU1WVJHUmxaMUF3U0dOR1JYZElXamxZWmxSVU9VZ3lRVk5mYTFSUmVrWk1YMHB1VkRGalNrNFNGMVZJUlhSaE9IWmtUWFZUVDI1bGMxQnhZbE0yZFVFMEdpSkJTRTR3UlRkSFVUVnBkM2RJVFRkcGNucDBVbVJ3ZDBGWFRHcEJMV3B0Y2taMzo5NmM5OTYxNQ",
+      "job_title": "HR Systems, Analytics & Payroll Analyst",
+      "employer_name": "CompTIA",
+      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGP72kiIy69P-qbt5K5q0-01S-vqPjVi3Eg0hN&s=0",
       "job_city": null,
+      "job_state": null,
+      "job_country": null,
+      "job_apply_link": "https://jobgether.com/offer/6af273e51b1a9ee7d65adea6-hr-systems-analytics-payroll-analyst",
+      "job_posted_at_datetime_utc": "2026-12-24T19:24:02.547358Z"
+    },
+    {
+      "job_id": "TmcwdnAtMmxPNmRlOG4zY0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZWHB5YWpOV1VIaHNXRTU1ZWt4dFlWTnJjR2RDZEVoemVHMVVXRVZ0UzJ4a1pIcEljMGh5ZDFBM1dsZzVUbDlRWVVkU1dsQmtaMjlRUnpOcFZYcFRSRmRzUTBKdE5reHJZMEUyUjFVeFRWZFpOeTF1Ym5GdVgwaHdUM1JTZWpoVlFXbDFjR1Z2YzJ4TGNWWlJZVmxIUm1sQlRqVjNla1Y0VjNNeFgxUkNVakowZWtoQ1RGTVNGMVZJUlhSaE9IWmtUWFZUVDI1bGMxQnhZbE0yZFVFMEdpSkJTRTR3UlRkR05uRlJNR2haWnpGclNtMU9SbTFPU3pOV2VIZzFkbWxvY25kMzo0NGRkMWNkNQ",
+      "job_title": "Analyst - Earn Up to $37/hr",
+      "employer_name": "TradeJobsWorkforce",
+      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxZcedD_3dF93ViStyNIWTQoxuaUqovO_AbE5a&s=0",
+      "job_city": "Los Angeles",
       "job_state": "California",
       "job_country": "US",
-      "job_apply_link": "https://www.recruit.net/job/payroll-hr-analyst-jobs/92678F44D26B64BF",
+      "job_apply_link": "https://www.talent.com/view?id=578665092146005126",
+      "job_posted_at_datetime_utc": "2025-08-07T00:00:00.000Z"
+    },
+    {
+      "job_id": "ZXFERWRXSFQyLWhiVnRPakFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZblpOUW14U2JtSTBhRnByVGtWRFNXTjNaRXN3WDFGaGVIbEZhVVZmYkUxWldtZHNjSEZqZURFMFZEaEpZM2R3UjBkcU4yaGpjbDlaVVhOT09FMTBiMFpzZGpFeGVVa3dRVEJqZDIxTGRuTnhVSGxSV1ZZeWEzZFlaVVJyV205T1puYzVPV0pPYjJVeVRrMVJZbGxaUkhJdE1FTkRTRmd5YWxGMlpEUjFVSE5yU1c1TU5GRVNGMVZJUlhSaE9IWmtUWFZUVDI1bGMxQnhZbE0yZFVFMEdpSkJTRTR3UlRkSVEzSjBSR2hpWkdkNU4weHZha2sxT0RONmJIaFRTekpvZEVGUjozODBjZTgwNw",
+      "job_title": "Senior HR Leader, U.S. Workforce",
+      "employer_name": "Mission Produce, Inc.",
+      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqUHMrVbtaN_SiaVDJ-8-j8ROPtNYaD9iSXtf8&s=0",
+      "job_city": "Oxnard",
+      "job_state": "California",
+      "job_country": "US",
+      "job_apply_link": "https://us.trabajo.org/job-2283-d0facbaf99c66c07412a4d93dc6865b1",
       "job_posted_at_datetime_utc": "2026-12-21T00:00:00.000Z"
     },
     {
-      "job_id": "Yk10VndnbXdGRU9UUF84cEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbVJFVEY5UldHRldkSEl4ZDJkNmF6ZFRNRzlCYldGd1lXeFFaek5CY1RWVk0xY3pUM1prVVhKVFl6Qk9hamhWZG1sUWR5MXBUbmRqY0hKelQweHBWa3RZUVZoRVNtaGxXRVU1Y0djMWFuVmhlSGRQWkRJM1NIbEVWa3QyYm1rMU1USmhPVlZrTTFSMWVFTklWRlZYTFdoMExWSlNhSE5rTmpKWFltSkJVak00Wlc1WlR6Y1NGMjU1UVhOaFgwaEZRbEIyY1cxTVVWQXhUMTlZZDFGTkdpSkJTRTR3UlRkR1YyMTNXQzFCZVdGMmFrTXpOREprVlY4NFpEVk9VMTl1ZFc5bjoyMmYyNTQ1MA",
-      "job_title": "Remote HRIS Analyst",
-      "employer_name": "Higgsfield",
-      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvvoe_8mVzRLfXY3hdLrrvDY1wghIT55TItQyM&s=0",
-      "job_city": null,
-      "job_state": null,
-      "job_country": null,
-      "job_apply_link": "https://www.talent.com/view?id=649323495412673409",
-      "job_posted_at_datetime_utc": "2026-12-07T00:00:00.000Z"
-    },
-    {
-      "job_id": "VGR1ZEJyVmpGNExDd1dmdUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVTEwYUVwVGVXOXRZMFV0YVVOYWNFNU9jRFZyWTJvMmIwRTJTRzE0VTE5R04xWTBSbmxtTm1nM05rRlZSRk4zWDI1bFdFTkxXVEUxTjBGWVNUTTNSMDlvUW5CMVdFTmZYek5vU3pCSlEwcG1abDlKTlVGa2VGWnBTa2ROY1hKSmVISmlOV1IzYzNSWlVWcDJVRFUwYW1kUlVGVkxSbVZEV2xCWlFuUnlXRzF1UW5KcVRHSVNGMjU1UVhOaFgwaEZRbEIyY1cxTVVWQXhUMTlZZDFGTkdpSkJTRTR3UlRkSWVHUTVTVVl4TUVkV2JYSmlZakpTVGtOYVZYcHZOWHBJUzFkMzoyMmYyNTQ1MA",
-      "job_title": "Remote HRIS Analyst",
-      "employer_name": "Instructure",
-      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAuagJvJW4VY8fp8AUwct2NbqPSKUthe07zoo1&s=0",
-      "job_city": null,
-      "job_state": null,
-      "job_country": null,
-      "job_apply_link": "https://www.talent.com/view?id=650953791007626257",
-      "job_posted_at_datetime_utc": "2026-12-17T00:00:00.000Z"
-    },
-    {
-      "job_id": "WUZLbU1DdlhXS1gyOUtONUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbFZOYkVKQlRXNVdTVXB0VHpGM1MyaHVYMWhRUkZRMFMyRmhUa2hWWkVkUVFqZGpZa0pKYkdZNVVHMWpabWRKU2pKMlpHaG1kWEZPTVhoMFFsRldTMmd3Wm1VM2RURktSMU5YVFhZeVkzVkRRbUYxY0VoRVgyWlZMV2xzY0U1WGJHRnZWRTVVWW5WRWQwSTRkRFZWVFhOSFVYRmZTMFJCU0VoYVJXbE1OVFZPTURWME5VOFNGMjU1UVhOaFgwaEZRbEIyY1cxTVVWQXhUMTlZZDFGTkdpSkJTRTR3UlRkSVZuSlFZWEJMUjJ0bU5UQnNTMHhKZGtSWlltbElkWEJUYjFkbjoyMmYyNTQ1MA",
-      "job_title": "Remote HRIS Analyst",
-      "employer_name": "Instructure",
-      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAuagJvJW4VY8fp8AUwct2NbqPSKUthe07zoo1&s=0",
-      "job_city": null,
-      "job_state": null,
-      "job_country": null,
-      "job_apply_link": "https://www.talent.com/view?id=650953793473156113",
-      "job_posted_at_datetime_utc": "2026-12-17T00:00:00.000Z"
-    },
-    {
-      "job_id": "Z18zemtKUllfNG9KRkViSEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbVJKU0RKdGVsTlpkRFZ4VEd4UFJUaENhRVZZV25OdFEyVmlSMUJIWTBab2VtVTRaM2QyTVRSTE1GRk9RamRmVjFnMlRVWm9TakZZWkU5eVpFTlpiRkpQUkZKWWJVWjFObTFUUVRSb00zaG9hSFZYVldWeFkwUXpVbU5ZUTBzeFZFNUZOWEEzV1hsS2JFaExjRk5aV20xeWNuaHFZbmxWVVhKSVdXcGpSemRvTlhOQ2FYUVNGMjU1UVhOaFgwaEZRbEIyY1cxTVVWQXhUMTlZZDFGTkdpSkJTRTR3UlRkR2MxUXhhamxGTFdwMFlVZE1UR2M0VW5OelQwMDFZVXBqTFZGUjo5NjlhYmU3NA",
+      "job_id": "Z18zemtKUllfNG9KRkViSEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZV2sxTW5weWIyaGFhSEpYV1hjMmQyeHdjVmx3Y3prM1UzVlBWblZOZGxoZmIxaE5iR1J1TWsxak9XTjNXV05NWkRCT1FVSnpaa2RSWnpsemNUQkNTakZYV0U1UVdreHFkRnBNUTJZeFpXMHlYMjVUVDNsUGVVbHZaVlYxYm5jeFVqRmpReTE2UVdKRldVZFlWa05ZYUVadU1UbFVaSFZLTFZSV1MxQm5XVlozUVVOTVUzZ1NGMVV6UlhSaFgzcFNUV05QTm5GMGMxQnhXVmRFY1ZFd0dpSkJTRTR3UlRkSFJrSlJVSFpKTW10dkxYbFZTemQwTTNKMVMyc3lWbmg1V1VOMzo5NjlhYmU3NA",
       "job_title": "Lead HRIS Analyst (751)",
       "employer_name": "GILLIG",
       "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZqasvp1VzmY9O2wwA0IJ-mtv6z0TALPiHII0I&s=0",
@@ -80,18 +47,18 @@
       "job_posted_at_datetime_utc": "2026-12-09T00:00:00.000Z"
     },
     {
-      "job_id": "S0pVTVFJQTR0VncyUzBvLUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVVZXVHpac01VMUhlSEpKZERWak0yeDRaVVpKVFhnMmEzaHpUSE5RVXpsWVl5MXFWV1ZwWWpCcWFXVkNValJ3TWxZNWRWQk1kR1pwYVZKa1FrWnVVRkJxU2pjNFYzTlVVRFI0UVdVNVIxSldibGh0UmxkU1dWSnFXamhMWVdselFreG5kUzFwZDI5SllXcExUVTA0VEhCemFuRmlhbmxmV1hKTFZuSmZZMk0wZDJsaFVWQVNGMjU1UVhOaFgwaEZRbEIyY1cxTVVWQXhUMTlZZDFGTkdpSkJTRTR3UlRkR1kyUmxkRzl4VXpaaGJWQlVXVFJFVjFkSlRHVlJRbVJNY2xsUjoyMmYyNTQ1MA",
-      "job_title": "Remote HRIS Analyst",
-      "employer_name": "Higgsfield",
-      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvvoe_8mVzRLfXY3hdLrrvDY1wghIT55TItQyM&s=0",
-      "job_city": null,
-      "job_state": null,
-      "job_country": null,
-      "job_apply_link": "https://www.talent.com/view?id=649323555027364737",
-      "job_posted_at_datetime_utc": "2026-12-07T00:00:00.000Z"
+      "job_id": "RzJtUjQ0MDlRcmNQQ1REYUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVWhSZURBMVJHTlRRbmhKVkVodVoxWllXVlp2VVVSVGFVaFhTRU0yYm1salYzQlBXRnA2T0dkb1VVVjFSa3czUkVsbmNVbFNVMnRYWTAwMVVTMXdSSFEzUmpoUFFTMXllSEpaU25nd1FpMXFiV2xDTTJSTVptNDBSRGwwWlZOMFJVaDNhM1JxVDB0WmREVmtlVUZPUVhGemRFNVFSazR0VjFOVmNHSTBSRGRuYjFFeFNtWVNGMVV6UlhSaFgzcFNUV05QTm5GMGMxQnhXVmRFY1ZFd0dpSkJTRTR3UlRkRlh6aDFZbUpDWHkweGNrcFRRbVZIVGtaU1lrcHZVbEZMUlVSUjo3Y2Q1ZDJmMw",
+      "job_title": "HR Systems Analyst",
+      "employer_name": "CHOC Children's Hospital",
+      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKCtP8fI6lJ7srDAfgqVV7F6OXEP3JqJe2TZEt&s=0",
+      "job_city": "Orange",
+      "job_state": "California",
+      "job_country": "US",
+      "job_apply_link": "https://www.jobzmall.com/choc-children-s-hospital/job/hr-systems-analyst-1",
+      "job_posted_at_datetime_utc": "2022-01-26T17:41:58.000Z"
     },
     {
-      "job_id": "aDE4THpXXzBiajlmc2lVTUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZa1ZtT1UxMlpHNDJMVUl6ZFV4R05GUnlSbXh5TUVkQ1RqRmFabnAyTVUxTE4zTjVkMFZpV21kV1dreE1jRVJFYXpWelNIZENVSGhmTnpWdFNXUTVhek4xWm5kRWRTMVNiVmx5UlMxcU4yWXdWR05hTVZOdFpISXdhbEUzZWxsVk5WaFdVRzB6TVRsV2MwWnpTRWxQV2s1dWJEbFFRVUpNUld3dFFXVmhlWGhMVFRST1kxRVNGMjU1UVhOaFgwaEZRbEIyY1cxTVVWQXhUMTlZZDFGTkdpSkJTRTR3UlRkRmFYazRUQzB0UjFaYWFWcElNV2xWZFRFMmFuRlBOa3BQYjNaMzo1N2MxNTQyNg",
+      "job_id": "aDE4THpXXzBiajlmc2lVTUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZalJNVjJWV1NURkZlSEZKYWxsdk56RnZObTB0TVhaNlRUZzNaVlp5U2xnMGMybDFTV1J3VUdZMVFUTXhNbWxVVDBKNU0wOXpNSGMwTURKaFMxVlJWbmRSYW0xdWNXZG9kSEEzY0c5cWNsVlFUV0V3VGpoU2FEZE5SamhSVWxKd1VtUlpSRXBOV0V0bmEzSlRla1JxTmpkRlExRnhhMlp2Ymsxa1gwczVNRE5JTmpCaGNWY1NGMVV6UlhSaFgzcFNUV05QTm5GMGMxQnhXVmRFY1ZFd0dpSkJTRTR3UlRkRlluTlRTalIzUVUxSmFtWndSekpYWkVSclRrTlhibWw0Y0ZCbjo1N2MxNTQyNg",
       "job_title": "Sr HRIS Analyst   Workday",
       "employer_name": "Global Channel Management",
       "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIwgYHzViCVTqmMQMfSFQLW13Ey5zmYAbd4gHe&s=0",
@@ -99,21 +66,10 @@
       "job_state": "California",
       "job_country": "US",
       "job_apply_link": "https://career.io/job/sr-hris-analyst-workday-san-diego-global-channel-management-7f55a035f3405776aa6a8b34f002a824",
-      "job_posted_at_datetime_utc": "2026-12-23T19:27:29.255404Z"
+      "job_posted_at_datetime_utc": "2026-12-24T19:24:07.377565Z"
     },
     {
-      "job_id": "ZVF4YnZyQkNfbXRLT0NLbUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVUY2Y1VkblpEVmlNblY1Y0VSdVRFTjBaVWhNWlROQ1pUZFVSMUl4ZFZZeFlXOWtURWR6VkdSWmNqSTBkaTFDYmt0RmVXZHdiakJ1WWsxcllYTktZbnBaV0hoV1dta3RTall5TlZCV1IzVnBlVEpIWkUxVU1EQndlRWhIVDBkTk9IQkRUVmRIY0VkUVRXdExiVWs0WkZkVk1VcFVUMVJEZDNnd1RFNWFNR3c0YldGSWR6VVNGMjU1UVhOaFgwaEZRbEIyY1cxTVVWQXhUMTlZZDFGTkdpSkJTRTR3UlRkSVJucGlPR1J1ZHpJNVNWWk5TVEJVTUhKMVJVeFlWRUZJVEVkMzo3ZWNmNjllZA",
-      "job_title": "Remote Sr HRIS Analyst",
-      "employer_name": "Refresco",
-      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUueJCoNbqAtEDE5vU_jqr1DoJWYIRE45bwYDl&s=0",
-      "job_city": null,
-      "job_state": null,
-      "job_country": null,
-      "job_apply_link": "https://www.talent.com/view?id=650515204508947473",
-      "job_posted_at_datetime_utc": "2026-12-14T00:00:00.000Z"
-    },
-    {
-      "job_id": "LUJqb25oZ2tkS21UY0c5aUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZalpXYVVWUlowODBaakJpVjI5WGVGWXdiV3d0U0VWSFgyZE9hblExT1hkMWVrUm1Na1p3Y2xadUxXd3RkME5oVlRad1RGazBMVnBUZGxkUmRXUkhablpmTWpOWU9IUkZVRWc1UkdJeFdIaEtPVUl5TldKT2NWQXhTa1ZOUzFKaWJqUkRjVEJTZUdsQ01YWmZhRVJVTW5SSFJUbEpNa0o0WTFOQ0xXUmhSRnBUU1RGNmFGVVNGMjU1UVhOaFgwaEZRbEIyY1cxTVVWQXhUMTlZZDFGTkdpSkJTRTR3UlRkSFYwNDRUV1pCUkd4WFJGUnRaRFZ0YTFBeldISk1SVnA0Tm5kUjpjNDNmMGZhNA",
+      "job_id": "LUJqb25oZ2tkS21UY0c5aUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVE51Tm1Gc2NYaGZOMFJuU0c1T2RXeEtSRkZXYURSVVlUVk5MVVZmZVZkek1WTldRWEY1T0Y4d1prTkVXVVJGVFMxeWRGRlNaM1ZLVkZKaWJXdFdjSEJwV1VaQ1IxWkVZVkJrY0ZWcGNrZHhTM1I2U2twMlFVMHpOa3N6T1V4TE4wSXlhVmd4VGtaU2JWQjZVa00xYzNZdFV6UmxaRmhVVlRCSVVVUk1OV1ZQTjNoQlYzRVNGMVV6UlhSaFgzcFNUV05QTm5GMGMxQnhXVmRFY1ZFd0dpSkJTRTR3UlRkSFlsVlFhamxxWkZwRmMwaHBlbkZPWTJoYVpWUnBZalJ3ZGxkMzpjNDNmMGZhNA",
       "job_title": "HRIS Analyst",
       "employer_name": "SpaceX",
       "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJgAPHgt97aNauRXyT9iExXyBE2FaI0k_02Yli&s=0",
@@ -124,73 +80,40 @@
       "job_posted_at_datetime_utc": "2022-01-05T23:18:42.000Z"
     },
     {
-      "job_id": "T2VhWk52aDFtZG5uRk1Ec0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZV1J5UjBKaWIzb3lhR2w1YTNVMmMwczFNRXBJTTJGWGFGUmZMVkZDYzAxaGNYUlFXbGR5YzFaTFgwaExlazFrWkZsMVV6UnpSSGxVWTNSRWVIZFNkVVl3UWt0QldEZFBaVlZXUlhJMk1rdHFXV3hVYVhob2QydFJOVmxWVGxVemNpMHhOemhFVnpKNWRVZHlWa1pNUmxwVWVXWjVNelZRVWpoSk5tZGZWbUV3TUZGYWFYUVNGMjU1UVhOaFgwaEZRbEIyY1cxTVVWQXhUMTlZZDFGTkdpSkJTRTR3UlRkSVNHcHRObFpqTFhneGVGWk1WUzFHZGxkWGNFUlpRbFpGUjB0Qjo3ZWNmNjllZA",
-      "job_title": "Remote Sr HRIS Analyst",
-      "employer_name": "Refresco",
-      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUueJCoNbqAtEDE5vU_jqr1DoJWYIRE45bwYDl&s=0",
-      "job_city": null,
-      "job_state": null,
-      "job_country": null,
-      "job_apply_link": "https://www.talent.com/view?id=650515208270058513",
-      "job_posted_at_datetime_utc": "2026-12-14T00:00:00.000Z"
+      "job_id": "dzBfZllELTYwTnowWkFGb0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbko2V0RCVldHVm1VelI1ZG01RE1rRlRWWHBzVFZwelZtcGpTVGx6VjFSME0ySk1lbGxHWXkwMFpuVjJZVGhQYmxsQ1N6UlJkMjg0TUcxc1gxQXhORFY1U1cwNWJGTjZMVTlKT0hjMmJsTk5OVlZzYkU1QldrTkZXVEpPVUZOTVZFdHBZMFU0Y1V4cVdWWndiMng0WWxOSllVbDNXbUZQUm01NmJtWjNXSFJ3TFRobFdWOFNGMVV6UlhSaFgzcFNUV05QTm5GMGMxQnhXVmRFY1ZFd0dpSkJTRTR3UlRkR1kycFpjRE5hY3pjMk1UWjZiRlI1WnkxWVJuVkNUelV4VUdGUjoyMzdmYWM4ZA",
+      "job_title": "HRIS Analyst - Production Support",
+      "employer_name": "Cedars-Sinai Medical Center",
+      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQft-znDSNAEaigAAzgCRLnR6gPpruNtPZ6GWDw&s=0",
+      "job_city": "West Hollywood",
+      "job_state": "California",
+      "job_country": "US",
+      "job_apply_link": "https://www.jobzmall.com/cedars-sinai-medical-center/job/hris-analyst-production-support-2",
+      "job_posted_at_datetime_utc": "2022-01-03T01:04:22.000Z"
     },
     {
-      "job_id": "RTgyU0kxLVdpX3hJaklVSEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZa0ZSWVRGNVEzcFViVWRxU1hKWWFWaDNRa2xPVlhaRVIyTXpYMGc0ZEhobmNrRnJPWE16ZFRKcGEwRk1Ta0ZmWVVRMU0wNDVOV0U0TlVrd1RXdHJTRWhaT1hOMlYwVnZVbmgxVFRGNlkwaFViM1l0UkhoaFYxTkJhMjFFY0hRd00yNWtlbEZuUVVWeWFHZGZWMjVQV1RBNWFFbGlhVnBMUVdwV1YwSktSSFJ2YVRCek1qTVNGMjU1UVhOaFgwaEZRbEIyY1cxTVVWQXhUMTlZZDFGTkdpSkJTRTR3UlRkR1MxQjBTa3hxV2pkT2JYTkJPRGRoT1VaTGRqVXpOWEp1YXpGQjo3ZWNmNjllZA",
-      "job_title": "Remote Sr HRIS Analyst",
-      "employer_name": "Refresco",
+      "job_id": "MnJkS1VqV3VCSnNiYkd0RUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZWEpYV1ZKWVNtcHVTWFkxYzNsQ1FWRkpPSEl4YjJwbldWbHdVRXBwZEhkWWJ6RlJOVkprZDA1U1NEZFRZMlY0U1dOS01XODFaR0pyV1RnellUZEtMVGRxUVRsdFdUWkdjVzgyVmpKb05FNXJSRWt6YVdjNGVqaExSME0zWjJaVWEyZHVSVEEzWjJjNGVYaG1WbkZIZGw5a1IzZG9hMUYwV21WTVFYaEpZMjVJZWtaWFowc1NGMVV6UlhSaFgzcFNUV05QTm5GMGMxQnhXVmRFY1ZFd0dpSkJTRTR3UlRkRll6RkRabmMwVkVaYVJISTFXbVkxVERWNWNUaGpZMGhmT1hObjphNzQyOWUwZQ",
+      "job_title": "Sr HRIS Analyst - Fremont, CA or Plano​/Dallas, TX",
+      "employer_name": "Delta Electronics, Inc.",
       "employer_logo": null,
+      "job_city": "Fremont",
+      "job_state": "California",
+      "job_country": "US",
+      "job_apply_link": "https://www.learn4good.com/jobs/fremont/california/info_technology/5736786128/e/",
+      "job_posted_at_datetime_utc": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "job_id": "QXhHU3cyUnVNZTFtZEZHLUFBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxXazlGTFhRNWRERmtZblV6UldoVWJVVnlVRjl2UVVsSFdrRm5NRzlxY1UxclNWUjBTa05CYTB0amJVaFlkRzVKZHpOT2NFTTJSazVWVUZSSlJWZDRkbE5hYlU4MGEyNVdZMlU0VURReWJYRm1VV1V3ZWxWalRrUmlhakJTU0ZsSGFGTmhYMFJLVjE5bGJEbHBUbUZCZVdOcVoydG5aWGhqUTBGdlptUkdhV0pYUW10M1gzTVNGbGRJUlhSaE4ycERUVGhFWkhObFRWQnVTbDl5U1VFYUlrRklUakJGTjBad1lsZFFhM00wZVVWalltaE1SMmRaZFdkQ1prbEZOemhxTFhjOjc3MGU2MGYy",
+      "job_title": "Compensation Analyst, HR​/Recruitment",
+      "employer_name": "Nextdoor",
+      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSslnXL9bDGGL97WZTO-oAbGJ-ca13UJGIJbS4Y&s=0",
       "job_city": null,
       "job_state": null,
       "job_country": null,
-      "job_apply_link": "https://www.talent.com/view?id=650515176637731857",
-      "job_posted_at_datetime_utc": "2026-12-14T00:00:00.000Z"
+      "job_apply_link": "https://www.learn4good.com/jobs/online_remote/hr_and_recruitment/5737221823/e/",
+      "job_posted_at_datetime_utc": "2026-12-22T00:00:00.000Z"
     },
     {
-      "job_id": "Zl9iNzlOY3paYXJyNGgzZkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbHB6VUZOSFlXc3RSMDFvUnpaWWFWbHFjVTB0TmxGek4zUmFaM0YxWVRGWVoyUk1OakJvYmpCek5tSlhRMmN6TmxWRVpTMUxhR3hCUmpKYWNWSXhabTlwV0RSNFMwaFFZVXhXUkU5bFR5MW9VVEJ6YjBjd1FsWnlWalUxVjJSWll6SlFZbnB4Y2tWUWRTMXRkRzkxVmsxTGVXOXZkRTE2TjJsM1ZUWmlOWFJzWWpCWU5FOFNGM0I1UVhOaFgwZzVSMkZJVnpWT2IxQjVPVWRGYlZFNEdpSkJTRTR3UlRkRldWUkNSMHA0ZFhGbU5VeFFYMnhXYW5ST2NtVmFhMjFaZWxCUjpmMjcwN2Q3OA",
-      "job_title": "Remote Compensation Analyst",
-      "employer_name": "The Wonderful Company",
-      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYbAQgU4lqJjnOw39VcpkqAmDmmZVk56NN0CO6&s=0",
-      "job_city": null,
-      "job_state": null,
-      "job_country": null,
-      "job_apply_link": "https://www.talent.com/view?id=635758303265360379",
-      "job_posted_at_datetime_utc": "2026-10-02T00:00:00.000Z"
-    },
-    {
-      "job_id": "eFlabTN5cnJwUlp3YWZ0NEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbmh1ZERWcFdrSnRXSFZITVRobE1VNDJUa05ZWjJka1Z6UjRZM0ZUZERWVVoyZHpjV0V6WDFwalFXUkJVRGxhUzA4MVR5MVRZV2hvYlVkeGFrOVRiVmMzYmtjMFJEY3RibGhTUlRoUU5WcDBVVlJKV21wSGFscFZTM0kyY0hwVGNGWjFObXQ1T0Rsck5IZE9ZVEJ5YWpWaFYyZGhSM0pUV0dZM01XaFdkekJNYlVkdmVIZ1NGM0I1UVhOaFgwZzVSMkZJVnpWT2IxQjVPVWRGYlZFNEdpSkJTRTR3UlRkR00zaFNNa3hETld0c2EyNVVOMUpsUWxOVmJHWkRZemhQYURaMzozZGE1NjZlYQ",
-      "job_title": "Remote Total Rewards Analyst",
-      "employer_name": "Propelis",
-      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQW7Q4MJjaBq0odCRICyVna1_caKNsCGezJBXxM&s=0",
-      "job_city": null,
-      "job_state": null,
-      "job_country": null,
-      "job_apply_link": "https://www.talent.com/view?id=643146441970362064",
-      "job_posted_at_datetime_utc": "2026-10-25T00:00:00.000Z"
-    },
-    {
-      "job_id": "TE8tRTBITGNwdHU3cTJZTEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZakYxZUVwdVVtaHVOVU0zY2pSVlVUQlBXbkJTWVd0bVdVVjVhM00zVjFWQ1pqSk9aakpRVlVwQk1qbGtNREpwT0RZMlVXUTRYeTFWV25scVpEZ3RUblV3YVdwbU0xa3pUR0ZKUTNOV1NtSmpTbkpTVkcwdGFHVlFhV0kwUlVOSU0yUjNNbkJNT1haUFdIWkxiSFZDY1hBMGRFNXlSR3RuYUU5Q2MwOTVjVlV0WmtKQ1pVRVNGM0I1UVhOaFgwZzVSMkZJVnpWT2IxQjVPVWRGYlZFNEdpSkJTRTR3UlRkSVJXcDVWMlJMUWtwclJuTjVTWEF4Y1VsZlNVcHpaUzFZVGtoMzozZGE1NjZlYQ",
-      "job_title": "Remote Total Rewards Analyst",
-      "employer_name": "Propelis",
-      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQW7Q4MJjaBq0odCRICyVna1_caKNsCGezJBXxM&s=0",
-      "job_city": null,
-      "job_state": null,
-      "job_country": null,
-      "job_apply_link": "https://www.talent.com/view?id=643146450609710800",
-      "job_posted_at_datetime_utc": "2026-10-25T00:00:00.000Z"
-    },
-    {
-      "job_id": "S3BpV3RPS1dCYzZBWk9ocEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVzFMU2tOcldrSldjMGRFYzJoNlExVnlNVFZYTFVsMFMwNVpVRVl3VkU1MVkyeEhZV2szVTBkbU1FdHBWakpNY2s5Q2NFMXBNREY0U1dWS2NHTXpUa1J2U1ZaNU5FZzVYekJNY1MwMmJWTmZaemxwVVhSWUxXeG9hbmh2TmxKblZIbzNYM2hqYVhkdFV6bHNhMWRwTmpNek5raHFiVW95ZUZvNWIwc3hibkpKTFdaTWNFUVNGM0I1UVhOaFgwZzVSMkZJVnpWT2IxQjVPVWRGYlZFNEdpSkJTRTR3UlRkSVUzTmxUMUJ1VEhkSGJEZGFjMDFCWjFCcmEyYzRkMFpaWjNOQjpkNDFjNzE2OA",
-      "job_title": "Senior Compensation Analyst",
-      "employer_name": "Snowflake",
-      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6A1ylfhyzUZ91D48oUUSF0g4-hIuZsItVoocX&s=0",
-      "job_city": null,
-      "job_state": null,
-      "job_country": null,
-      "job_apply_link": "https://www.thesaasjobs.com/jobs/816585327-senior-compensation-analyst",
-      "job_posted_at_datetime_utc": "2026-11-20T00:00:00.000Z"
-    },
-    {
-      "job_id": "dWFERGFsb0FWX3FEcjBmVEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVWh3YTBSWlVsbzBPV1JYY0RGbVdHUlNNV3RRUVVoVGRVOXpXbVJIYm1ONVIzbE9VMjgzUzJ0WU5GZHFWRGxRZWpKeGJqTnJOWFI2UXpCMlVHMHdRVVZsZFZSQmRUUmpRVkJrTmxGNlkzaFBiMXBRYlZKTmIxTlRRWHA0ZHpobmVXaDNZbTFWVlRNeFZGRk9kbEZxUm5wcVIyZFhVVXAxUmtoTVJEaHZUMGxQTFUxSU4zRVNGM0I1UVhOaFgwZzVSMkZJVnpWT2IxQjVPVWRGYlZFNEdpSkJTRTR3UlRkRmFqUk1VRVpoWnpnMFdVNVplVXd5VG5JMVJ5MVFRbXBYYkVaUjozNjA0NTI3OQ",
+      "job_id": "dWFERGFsb0FWX3FEcjBmVEFBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxZUzB5YlRGdmVuTTBhRzFLTTAwemJXODJNR3B2VjFNNGRqTnJhbWt6YXpreFEyRnJObWN3YmtwT1RuZG9TSFZXTTJWME1HWTBUR3B6TTFoNVRqVm9Uak5zYzFCcmFVRkRNakp1ZVZCM1ZYZzRlREZhUWs1NGVIWXlaV3ROZEUxR09IbHdlVkZpUVhWUlJHTmlMV28xUldzek5GazNVbVZQZWs1TVFrTnBRM1p2YkVWbFVHNFNGbGRJUlhSaE4ycERUVGhFWkhObFRWQnVTbDl5U1VFYUlrRklUakJGTjBWWGJISkxkREJ5VlV4cFltcGFObkpIWlhkeU1raG5abXhIUldjOjM2MDQ1Mjc5",
       "job_title": "Compensation Analyst",
       "employer_name": "California State University-Fullerton",
       "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGt6UpRiLwxHA-d2Pu2-G5VX418Bo1kmC7-Tcr&s=0",
@@ -198,43 +121,32 @@
       "job_state": "California",
       "job_country": "US",
       "job_apply_link": "https://www.jobzmall.com/california-state-university-fullerton/job/compensation-analyst-64",
-      "job_posted_at_datetime_utc": "2020-12-22T18:35:57.000Z"
+      "job_posted_at_datetime_utc": "2026-12-24T19:24:13.222501Z"
     },
     {
-      "job_id": "YzNtNWFxaGJkaGI0Q3BUMUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXak4zYkRCblNtRlZWa2xzVFhwUGNrZzVVR3Q0T0UxTmExUTNUa3RhTm1vMWFGZDFjbVpVVmpWdFNubDJhbHBQWkhWRWRFeDVZbE15ZVZBd1pUYzRMVkpzTm01WFQzZzRWbVZPYm5NMWFUSmxRMFZvUm1Obk5HcDRVMkp2T1U1bGVtdFRjbkUxVFhadGVuVTFVMDB5YW5sT1JYVTRNRTlKYW05V1drZDFNalpuUjFnd01Fd1NGM0I1UVhOaFgwZzVSMkZJVnpWT2IxQjVPVWRGYlZFNEdpSkJTRTR3UlRkRk1FSk5ObXRXZGxoZk1FaHlRVm8wUm1wak4yaHRNbGxVWWsxbjo3ZjM2Y2VhZQ",
-      "job_title": "Remote Executive Compensation Analyst",
-      "employer_name": "SanDisk",
-      "employer_logo": null,
-      "job_city": null,
-      "job_state": null,
-      "job_country": null,
-      "job_apply_link": "https://www.talent.com/view?id=635758315394966388",
-      "job_posted_at_datetime_utc": "2026-12-23T19:27:41.285812Z"
+      "job_id": "S3BpV3RPS1dCYzZBWk9ocEFBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxXVGQwVFdKdk5GUk1hMDFtUkRobVlYb3RaamRaVm1kVVFscEVlRVpGYzNkR05FUnpPWFZyUVRJeVNHaE9OV2hwWTB0eGN6ZE9WRnA1UVVwVVRqTkliMHN0VVU1VmNVWlZTVmMzZVRad1NrSkdaMHAwWVRseFpreFJjWEZqZFRsR1YzRk9lREJYWlROZk1EZEZVVjh6Yld0b1VubGpVMUpZYVc5eU5sWlpNWEZhV0dGUk9WOFNGbGRJUlhSaE4ycERUVGhFWkhObFRWQnVTbDl5U1VFYUlrRklUakJGTjBkbFEwSmlVRXgxVjNObE5YQnRPWFpZU0MxZmNETnZMV2h5VFVFOmQ0MWM3MTY4",
+      "job_title": "Senior Compensation Analyst",
+      "employer_name": "Snowflake",
+      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsnnPmfD-diy8KAR57cwO5zsakPJAJsgv7TXdB&s=0",
+      "job_city": "Menlo Park",
+      "job_state": "California",
+      "job_country": "US",
+      "job_apply_link": "https://bebee.com/us/jobs/senior-compensation-analyst-snowflake-us-ca-menlo-park--t7xk-960729892",
+      "job_posted_at_datetime_utc": "2026-12-24T19:24:13.222510Z"
     },
     {
-      "job_id": "VmticmpZdXh3ekJEN3lGWUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVEZmVURaTU1GWm1jVVl0WW5kR1VFeEpaRmxRY2pkaVRHWk1WRGxwVDNGcVFuTmZaRzVCZDI4MFZVOXNTRGxtVUhBMk5tcHFNekpSU2xkRlRrSXhhVmg1UTNaVGRrOXNRVXhQYld4amN6TnVNbTVvY0dWd1RqSTFiMDlPVW13MVltVkRRbWRpVjBoVVEyTmxWMVo0T0hsblYyZFhTbXBGV0RCVVZHRjJPSE5YWkVKbVQwa1NGM0I1UVhOaFgwZzVSMkZJVnpWT2IxQjVPVWRGYlZFNEdpSkJTRTR3UlRkR2JtMWpSR1JCYVVaS1NWUnlPRkpFTmtOUlMzQjJOR3g1TVdwbjoxYWRhNjYxOQ",
-      "job_title": "Remote Sr. Compensation Analyst",
-      "employer_name": "Convergint Career",
-      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSImZhxZhCGoXOKd1DRNY5PEVTE4gt4f1lNWbK9&s=0",
-      "job_city": null,
-      "job_state": null,
-      "job_country": null,
-      "job_apply_link": "https://www.talent.com/view?id=635756936263829651",
-      "job_posted_at_datetime_utc": "2026-12-13T00:00:00.000Z"
+      "job_id": "VTVDZlNvM2lnZHhLaTZabEFBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxXamN6YURVMFZHbzFlR3RpV1RsMmFHdEZUbVpMVEhNelNGUjBNMGxXY1RGZmJYTlVUVlZyTW10R1lYQk1ka2MwVTI1a1gwMXhPRms0VkdoV1gxUkpjbDkwUTFCemFWOUJZbmgxVVZWa2JqSTNlWHBaY0hsVVlsbDJOVlJOYWxCUFpqWnFXa2RrVTNwNFYzZFFha3h6ZW5ac2FUZENUbFZOZUdWb1VXSXpOMDVvT1U1eFMzY1NGbGRJUlhSaE4ycERUVGhFWkhObFRWQnVTbDl5U1VFYUlrRklUakJGTjBWMVIzcEJZMUJSWlY5SVMyNTRSazB0U21sWGRYRktTa1ZKZW1jOmQxNGFmOTcw",
+      "job_title": "Global Total Rewards Analyst",
+      "employer_name": "Warner Bros.",
+      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROgzVyZaKZ0o63FOV8QRYo2Qa5zMWfqwQ7CXJB&s=0",
+      "job_city": "Burbank",
+      "job_state": "California",
+      "job_country": "US",
+      "job_apply_link": "https://www.jobzmall.com/warner-bros/job/global-total-rewards-analyst-1",
+      "job_posted_at_datetime_utc": "2023-02-02T20:03:11.000Z"
     },
     {
-      "job_id": "XzNhZlgwQS16aUM4Zzd1TEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXWGM1WW1acFNISlRjbVppWDFJemNGWmhZalJJVW05bGNVMHlia1p3Ym5kaWEzWkNkMmx1VDNsNGFEWjJVbTFQVDBOSk5WUkdVMDVQY0ZGV1kzSXlOM010VERkVmREUmFkMkZRWlVGclV6QnNkeTE0WjJsb01reGpRVzlaUlVaQ2JHWlliVzAzVFRsNlN6WnRUSEZ2WjFwdWNISm5RbWhTVjJwdlNrcHFVRWd5UWxKSVExY1NGM0I1UVhOaFgwZzVSMkZJVnpWT2IxQjVPVWRGYlZFNEdpSkJTRTR3UlRkR2VYcE9XVE5ZUVhOelZVODVaV2s1WjBod1lWUm5VMVo1Y2xwbjoxYWRhNjYxOQ",
-      "job_title": "Remote Sr. Compensation Analyst",
-      "employer_name": "Convergint Career",
-      "employer_logo": null,
-      "job_city": null,
-      "job_state": null,
-      "job_country": null,
-      "job_apply_link": "https://www.talent.com/view?id=635756939645487251",
-      "job_posted_at_datetime_utc": "2026-12-01T00:00:00.000Z"
-    },
-    {
-      "job_id": "UmJUS0dGQ1BXMEQ5LW0zbkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZV1pWTFVOdlZrdENWbXBwUjI1VU1GOXpka2N6ZGpnek9ITTBVamM0TnkxTlNETkZkRmRtU2pnMmJrOXhTek0zYlhkcmRFNHhSR1ZNTFhOMVlqSTBXQzFxTldGWGNXOTJVbDg1ZDJ4MVpFUTJjbE50VUZkcE1XTjBWbXR5YjJONWRXSXRWMXB5V0ZnMlZVdGxXR1V3TFV0c05VMDRSM2xzYWpORVdHTk1RMGRCTlRoaVNsb1NGM0I1UVhOaFgwZzVSMkZJVnpWT2IxQjVPVWRGYlZFNEdpSkJTRTR3UlRkR2VqTmpZbXh0WVRrM1ZHSmxkalpIYVROMGVGaGxibWxrYzBWUjozNjA0NTI3OQ",
+      "job_id": "UmJUS0dGQ1BXMEQ5LW0zbkFBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxXbUZ0UjA1ck1sVnJVbGxqT0dsS1oweFRkMDVXTVdkd1VuZFdaMDQwV0MxMk1VVmhlVkpYTkc5VU5qVnJMV3BxZEc1MWMybHBlRTFuWmw5eGRUTjZTM2R6VkVWRlRHUnhlbkp0VkhWVlFsVlpaVkZhUlZCekxYRlhSMVJIVVdwRk4yVmhaM05sVFhoU2FIY3lUa3d4Y21WNFdrRlZXbHBHTW13M1RIWlFiRTV6WkUxWmMyY1NGbGRJUlhSaE4ycERUVGhFWkhObFRWQnVTbDl5U1VFYUlrRklUakJGTjBWMGRUazFRVEZRTlhOMU4wNWtRbXQ0TnpkWGIwdE1lRWh5YUdjOjM2MDQ1Mjc5",
       "job_title": "Compensation Analyst",
       "employer_name": "HOAG",
       "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7_k9FrIpNOMZM78ind0Kb2fXr8XfriOK7UMjC&s=0",
@@ -245,15 +157,26 @@
       "job_posted_at_datetime_utc": "2020-09-06T01:03:04.000Z"
     },
     {
-      "job_id": "TmVqZEhYTUxwVVd3SWJBd0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXV3QwZFdwUmJ6ZFplRE5PZDE5clpYcFNVVFp0YUZCS1dUaFBNMTkzUkVseExYZGFOekZETUUwNVJGcG5OR3MyZWtWSVNteFNTbmRZVXpWdkxWWmZhMVl6TVdONmIwOUVRMUIwZERSdlIxWmlkbGRZYTA5WmNqQjZVMnhFVFhKWGJUUndaemxrZEVWaVZUVlJVSG8yYWtGNVMxVmhVMHRIUTBSNVJFWmZTVTVQZGxab2VYSVNGM0I1UVhOaFgwZzVSMkZJVnpWT2IxQjVPVWRGYlZFNEdpSkJTRTR3UlRkSVpqVXRXbXhpY2xWdFIzSmxjbTVGVjFoaVdqRkZjM1YzVjJKQjoxYWRhNjYxOQ",
-      "job_title": "Remote Sr. Compensation Analyst",
-      "employer_name": "Convergint Career",
-      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSImZhxZhCGoXOKd1DRNY5PEVTE4gt4f1lNWbK9&s=0",
-      "job_city": null,
-      "job_state": null,
-      "job_country": null,
-      "job_apply_link": "https://www.talent.com/view?id=635756963972712595",
-      "job_posted_at_datetime_utc": "2026-12-13T00:00:00.000Z"
+      "job_id": "clFnbE5lVWxlM0p1dEl2NkFBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxXamhXVjJ4VlZucFljMjUxYmpsSGRWTmxWMFJqVkMxUmVVbENZM2hTZEROTU4yWnlhekJ6YW1KTVVWTkJlalJFZVdOeVRHdE1WVXhaUzIxeVdXcHZjbWh5U0RkS1psRkVNRFkyVWxNME56SldWMkpQUW5GdWFXeFFlVnBGUkd4bGNYTlNTMVJVUVVKRWNXSXRRWFZETXpSeFdFTTROa0ZXVGxkdGR6YzVVRmh0YVhJMWNtNFNGbGRJUlhSaE4ycERUVGhFWkhObFRWQnVTbDl5U1VFYUlrRklUakJGTjBad1ZWZFBNREZvV21wWGExZHpPVGh6TmtGaFZtUjBjM0pLWjNjOjM2MDQ1Mjc5",
+      "job_title": "Compensation Analyst",
+      "employer_name": "RAND Corporation",
+      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRu4pP6Y4BWsEJ_P8RqVcovQdLwICc0g7pbWheG&s=0",
+      "job_city": "Santa Monica",
+      "job_state": "California",
+      "job_country": "US",
+      "job_apply_link": "https://www.jobzmall.com/rand-corporation/job/compensation-analyst-70",
+      "job_posted_at_datetime_utc": "2021-04-16T16:04:27.000Z"
+    },
+    {
+      "job_id": "bnRNSjEyS2VuVER4VmQwSkFBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxXbkZrYTBGeFRISlpZeTB5WVRac1ZFWlVUamRXWkMxb1VuZG5hVXc0WTI1Nk9VdHhSV3RzYUVOVWEwNWtabkJXYzNKVFYydDVVVWRmVmtsVFVGbzRiazU2ZG5CWExXc3dWbXhPTFdZeFYyTlZkMFJRTmxObGNtcE9UM0JyYVROUU5rWnVVbTh3VlU5aFJrNTNOazl6WlRaTk1ERmZlbXN3YVhkWmNIWXlPRFJrY0dOVVEyRVNGbGRJUlhSaE4ycERUVGhFWkhObFRWQnVTbDl5U1VFYUlrRklUakJGTjBVd05XNU9Oell0WjJkdlRuaFhVUzAxYjJNeVNUQnpURUZhYlZFOjEwMmQyZmVl",
+      "job_title": "Senior Compensation Analyst | Global",
+      "employer_name": "Electronic Arts",
+      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDT-mFcuKqf7SwMwmtbc0lXL6ywFm3KECDb0-X&s=0",
+      "job_city": "Stockton",
+      "job_state": "California",
+      "job_country": "US",
+      "job_apply_link": "https://www.learn4good.com/jobs/stockton/california/hr_and_recruitment/5708143591/e/",
+      "job_posted_at_datetime_utc": "2026-12-05T00:00:00.000Z"
     }
   ]
 }
